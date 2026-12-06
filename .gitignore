@@ -1,0 +1,20 @@
+# chei API
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Excel: fișiere temporare cât timp foaia e deschisă
+~$*.xlsx
+
+# editoare / sistem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# rezultate obținute cu modelul simulat (doar pentru testarea fluxului)
+rezultate/*_simulat*

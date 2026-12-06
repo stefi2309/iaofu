@@ -1,0 +1,29 @@
+{
+  "_descriere": "Exemplele puse în promptul de evaluare (few-shot). Toate provin din setul de CALIBRARE; scriptul refuză un exemplu din setul de test. Etichetele sunt cele din adnotare; justificările sunt scrise de echipă.",
+  "exemple": [
+    {
+      "id_raspuns": "F1_04",
+      "criterii": [
+        {"id_criteriu": "F1_C1", "justificare": "„Când e cald” exprimă faptul că temperatura e mare.", "eticheta": "indeplinit", "incredere": "ridicata"},
+        {"id_criteriu": "F1_C2", "justificare": "„Bucățelele mici” sunt particulele; „se zbat mai tare și au nevoie de mai mult loc” spune că se mișcă mai intens și ocupă mai mult spațiu. Ideea e corectă, chiar dacă formularea nu e științifică.", "eticheta": "indeplinit", "incredere": "ridicata"}
+      ],
+      "atipic": false
+    },
+    {
+      "id_raspuns": "B1_07",
+      "criterii": [
+        {"id_criteriu": "B1_C1", "justificare": "Nu spune că la efort corpul produce căldură sau că temperatura crește; „grăsimea arsă” nu exprimă această idee.", "eticheta": "neindeplinit", "incredere": "ridicata"},
+        {"id_criteriu": "B1_C2", "justificare": "Menționează evaporarea, dar afirmă că ea încălzește corpul, adică opusul criteriului. Termenul corect folosit greșit nu îndeplinește criteriul.", "eticheta": "neindeplinit", "incredere": "ridicata"}
+      ],
+      "atipic": false
+    },
+    {
+      "id_raspuns": "B2_09",
+      "criterii": [
+        {"id_criteriu": "B2_C1", "justificare": "Numește fotosinteza, dar nu spune că prin ea planta își produce hrana. Termen fără explicație.", "eticheta": "partial", "incredere": "medie"},
+        {"id_criteriu": "B2_C2", "justificare": "Nu spune că lumina este sursa de energie.", "eticheta": "neindeplinit", "incredere": "ridicata"}
+      ],
+      "atipic": false
+    }
+  ]
+}

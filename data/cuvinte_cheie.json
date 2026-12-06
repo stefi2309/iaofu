@@ -1,0 +1,22 @@
+{
+  "_descriere": "Cuvinte cheie pentru varianta de referință, scrise ca de un profesor, din soluția model și din termenii uzuali ai lecției (fără a privi setul de test). Fiecare criteriu are una sau mai multe GRUPE; o grupă e satisfăcută dacă apare oricare dintre expresiile ei (expresii regulate, aplicate pe text fără diacritice, cu litere mici). Toate grupele => indeplinit; doar o parte => partial; niciuna => neindeplinit.",
+  "criterii": {
+    "F1_C1": [["temperatur", "cald", "caldur", "incalz", "incin"]],
+    "F1_C2": [["particul", "atom", "molecul"], ["\\bmisc", "\\bmist", "vibr", "agit", "departeaz", "indeparteaz", "distant", "spatiu"]],
+
+    "F2_C1": [["\\bgol", "\\baer"], ["densitat", "\\bdens"]],
+    "F2_C2": [["arhimed", "imping"], ["dezlocui", "la o parte", "volum"]],
+
+    "B1_C1": [["caldur", "temperatur", "incalz", "\\bcald"]],
+    "B1_C2": [["evapor"], ["rac", "pierde\\w* caldur"]],
+
+    "B2_C1": [["fotosintez"], ["hran", "glucoz", "zahar", "substant"]],
+    "B2_C2": [["energi"], ["lumin", "soare", "solar", "raz"]],
+
+    "G1_C1": [["\\bax"], ["inclin"]],
+    "G1_C2": [["emisfer"], ["raz", "direct", "perpendicular", "zile\\w* mai lung"]],
+
+    "G2_C1": [["\\bsol\\b", "\\bsolul", "suprafat", "pamant"], ["incalz"]],
+    "G2_C2": [["rarefiat", "\\brar"], ["presiun", "altitudin"]]
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "domeniu": "Științe ale naturii, nivel gimnaziu",
+  "etichete": ["indeplinit", "partial", "neindeplinit"],
+  "intrebari": [
+    {
+      "id": "F1",
+      "materie": "fizica",
+      "intrebare": "De ce se lungesc șinele de cale ferată vara?",
+      "criterii": [
+        {
+          "id": "F1_C1",
+          "descriere": "Menționează că temperatura crește sau că șina primește căldură / se încălzește.",
+          "pondere": 0.4,
+          "importanta": 2
+        },
+        {
+          "id": "F1_C2",
+          "descriere": "Explică faptul că particulele (atomii) metalului se mișcă sau vibrează mai intens și se depărtează unele de altele, deci materialul ocupă mai mult loc.",
+          "pondere": 0.6,
+          "importanta": 1
+        }
+      ]
+    },
+    {
+      "id": "F2",
+      "materie": "fizica",
+      "intrebare": "De ce plutește un vapor din fier, deși o bilă de fier se scufundă?",
+      "criterii": [
+        {
+          "id": "F2_C1",
+          "descriere": "Explică faptul că vaporul e gol / conține mult aer, deci în medie (fier + aer) este mai puțin dens decât apa.",
+          "pondere": 0.5,
+          "importanta": 1
+        },
+        {
+          "id": "F2_C2",
+          "descriere": "Menționează că apa împinge vaporul în sus (forța arhimedică) pentru că vaporul dezlocuiește (dă la o parte) multă apă.",
+          "pondere": 0.5,
+          "importanta": 2
+        }
+      ]
+    },
+    {
+      "id": "B1",
+      "materie": "biologie",
+      "intrebare": "De ce transpirăm când facem efort?",
+      "criterii": [
+        {
+          "id": "B1_C1",
+          "descriere": "Menționează că în timpul efortului corpul produce mai multă căldură sau că temperatura corpului crește.",
+          "pondere": 0.4,
+          "importanta": 2
+        },
+        {
+          "id": "B1_C2",
+          "descriere": "Explică faptul că transpirația se evaporă de pe piele și astfel preia căldură, răcind corpul.",
+          "pondere": 0.6,
+          "importanta": 1
+        }
+      ]
+    },
+    {
+      "id": "B2",
+      "materie": "biologie",
+      "intrebare": "De ce au plantele nevoie de lumină?",
+      "criterii": [
+        {
+          "id": "B2_C1",
+          "descriere": "Menționează că plantele își produc singure hrana (zaharuri / substanțe organice) prin fotosinteză.",
+          "pondere": 0.6,
+          "importanta": 1
+        },
+        {
+          "id": "B2_C2",
+          "descriere": "Menționează că lumina este sursa de energie pentru acest proces.",
+          "pondere": 0.4,
+          "importanta": 2
+        }
+      ]
+    },
+    {
+      "id": "G1",
+      "materie": "geografie",
+      "intrebare": "De ce avem anotimpuri?",
+      "criterii": [
+        {
+          "id": "G1_C1",
+          "descriere": "Menționează că axa Pământului este înclinată.",
+          "pondere": 0.5,
+          "importanta": 1
+        },
+        {
+          "id": "G1_C2",
+          "descriere": "Explică faptul că, pe parcursul anului (în mișcarea în jurul Soarelui), o emisferă primește razele mai direct / are zile mai lungi, apoi cealaltă.",
+          "pondere": 0.5,
+          "importanta": 2
+        }
+      ]
+    },
+    {
+      "id": "G2",
+      "materie": "geografie",
+      "intrebare": "De ce e mai frig pe vârful unui munte decât la poalele lui?",
+      "criterii": [
+        {
+          "id": "G2_C1",
+          "descriere": "Menționează că aerul se încălzește mai ales de la suprafața pământului, nu direct de la Soare.",
+          "pondere": 0.5,
+          "importanta": 2
+        },
+        {
+          "id": "G2_C2",
+          "descriere": "Explică faptul că la altitudine aerul este mai rarefiat (presiune mai mică) și reține mai puțină căldură / se răcește.",
+          "pondere": 0.5,
+          "importanta": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "n_raspunsuri": 20,
+  "n_criterii": 40,
+  "criterii": {
+    "acord_procent": 0.875,
+    "cohen_kappa": 0.7901,
+    "cohen_kappa_ponderat_liniar": 0.8736
+  },
+  "atipic": {
+    "acord_procent": 0.95,
+    "cohen_kappa": 0.8276
+  },
+  "matrice_confuzie": {
+    "randuri_A": [
+      "neindeplinit",
+      "partial",
+      "indeplinit"
+    ],
+    "coloane_B": [
+      "neindeplinit",
+      "partial",
+      "indeplinit"
+    ],
+    "valori": [
+      [
+        16,
+        1,
+        0
+      ],
+      [
+        2,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        17
+      ]
+    ]
+  }
+}
