@@ -1,0 +1,26 @@
+{
+  "sistem": "cuvinte_cheie_calibrare",
+  "set": "calibrare",
+  "rulari": {
+    "1": {
+      "n_raspunsuri": 15,
+      "n_criterii": 30,
+      "acord": 0.6667,
+      "cohen_kappa": 0.4329,
+      "cohen_kappa_ponderat": 0.5221,
+      "indeplinit_precizie": 1.0,
+      "indeplinit_recall": 0.6667,
+      "indeplinit_f1": 0.8,
+      "acord_pe_categorii": {
+        "atipic": 1.0,
+        "corect_apropiat": 1.0,
+        "corect_parafraza": 0.2,
+        "gresit_cuvinte_cheie": 0.0,
+        "incomplet": 1.0
+      },
+      "nota_eroare_medie_absoluta": 2.2,
+      "rata_erori_atipice": 0.0,
+      "rata_erori_obisnuite": 0.3846
+    }
+  }
+}

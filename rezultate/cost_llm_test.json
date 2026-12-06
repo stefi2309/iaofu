@@ -1,0 +1,14 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "simulat": false,
+  "set": "test",
+  "rulari": 3,
+  "raspunsuri": 54,
+  "tokeni_intrare": 288874,
+  "tokeni_iesire": 35737,
+  "tokeni_pe_raspuns": 6011,
+  "cost_estimat_usd": 0.0,
+  "cost_pe_raspuns_usd": 0.0,
+  "durata_sec": 963.7,
+  "nota": "costul e 0 dacă PRET_INTRARE_1M / PRET_IESIRE_1M nu sunt completate în .env"
+}

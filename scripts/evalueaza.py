@@ -103,6 +103,12 @@ def main():
         pred = pred.rename(columns={"atipic": "atipic_pred"})
     if args.set != "toate":
         gold = gold[gold["set"] == args.set]
+    # exemplele din prompt nu se evaluează (modelul le-a văzut deja cu etichetele corecte)
+    with open(DATA / "exemple_prompt.json", encoding="utf-8") as f:
+        exemple = {e["id_raspuns"] for e in json.load(f)["exemple"]}
+    if gold["id_raspuns"].isin(exemple).any():
+        print(f"[info] exclud exemplele din prompt: {', '.join(sorted(exemple & set(gold['id_raspuns'])))}")
+        gold = gold[~gold["id_raspuns"].isin(exemple)]
 
     m_all = gold.merge(pred, on=["id_raspuns", "id_criteriu"], suffixes=("_gold", "_pred"))
     lipsa = len(gold) * pred["rulare"].nunique() - len(m_all)

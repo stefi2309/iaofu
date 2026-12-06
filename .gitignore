@@ -18,3 +18,7 @@ Thumbs.db
 
 # rezultate obținute cu modelul simulat (doar pentru testarea fluxului)
 rezultate/*_simulat*
+
+# documente Word (raport, liste de lucru) - nu intra in repo
+docs/*.docx
+~$*.docx

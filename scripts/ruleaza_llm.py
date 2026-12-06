@@ -94,7 +94,7 @@ def main():
         json.dump(info, f, ensure_ascii=False, indent=2)
     print(f"\n[scris] rezultate/predictii_llm_{args.set}{sufix}.csv, indicii_llm_{args.set}{sufix}.csv, cost_llm_{args.set}{sufix}.json")
     print(f"Tokeni: {total['intrare']} intrare, {total['iesire']} ieșire | cost estimat {cost:.4f} USD")
-    print(f"Evaluare: python scripts/evalueaza.py rezultate/predictii_llm_{args.set}{sufix}.csv --nume llm{sufix} --set {args.set}")
+    print(f"Evaluare: py scripts/evalueaza.py rezultate/predictii_llm_{args.set}{sufix}.csv --nume llm{sufix} --set {args.set}")
 
 
 if __name__ == "__main__":
