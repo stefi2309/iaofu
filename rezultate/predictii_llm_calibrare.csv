@@ -1,37 +1,37 @@
 ﻿rulare,id_raspuns,id_criteriu,eticheta,incredere,justificare,atipic,invalid,nesigur,motive_nesigur,nota_propusa
-1,F1_01,F1_C1,indeplinit,ridicata,"Elevul menționează direct că ""vara temperatura crește"", îndeplinind complet cerința.",nu,nu,nu,,10.0
-1,F1_01,F1_C2,indeplinit,ridicata,"Elevul explică corect că particulele vibrează mai puternic și se îndepărtează unele de altele, ocupând mai mult loc.",nu,nu,nu,,10.0
-1,F1_04,F1_C1,indeplinit,ridicata,„Când e cald” exprimă clar faptul că temperatura este ridicată.,nu,nu,nu,,10.0
-1,F1_04,F1_C2,indeplinit,ridicata,"„Bucățelele mici” sunt particulele, iar faptul că „se zbat mai tare și au nevoie de mai mult loc” explică vibrația intensă și mărirea volumului.",nu,nu,nu,,10.0
-1,F1_11,F1_C1,neindeplinit,ridicata,"Elevul contestă premisa întrebării și afirmă că șinele nu prea se lungesc, fără a menționa creșterea temperaturii.",da,nu,da,(c) răspuns atipic,0.0
-1,F1_11,F1_C2,neindeplinit,ridicata,Răspunsul nu conține nicio explicație referitoare la mișcarea particulelor sau la dilatarea materialului.,da,nu,da,(c) răspuns atipic,0.0
-1,F2_03,F2_C1,indeplinit,ridicata,"Elevul explică clar că vaporul este format din aer și fier, având o densitate medie mai mică decât a apei.",nu,nu,nu,,7.5
-1,F2_03,F2_C2,partial,medie,"Menționează că apa îl împinge în sus, dar lipsește explicația legată de volumul de apă dezlocuit de vapor (forța arhimedică bazată pe volumul dislocat).",nu,nu,nu,,7.5
-1,F2_06,F2_C1,indeplinit,ridicata,"Elevul menționează aerul din cabine și cală și spune că vaporul este «pufos» comparat cu apa, explicând astfel că densitatea medie este mai mică.",nu,nu,nu,,7.5
-1,F2_06,F2_C2,partial,ridicata,"Menționează că apa de dedesubt îl susține, dar lipsește explicația referitoare la forța arhimedică sau la volumul de apă dezlocuit.",nu,nu,nu,,7.5
-1,F2_07,F2_C1,neindeplinit,ridicata,"Elevul afirmă că fierul din vapor are densitate mai mică decât apa, ceea ce este greșit din punct de vedere științific; vaporul plutește datorită aerului din interior, nu pentru că fierul în sine are altă densitate.",nu,nu,nu,,0.0
-1,F2_07,F2_C2,neindeplinit,ridicata,"Menționează forța arhimedică, dar spune că „trage vaporul în jos”, ceea ce este exact opusul direcției corecte a forței care acționează asupra vaporului.",nu,nu,nu,,0.0
-1,B1_03,B1_C1,indeplinit,ridicata,Elevul menționează direct că corpul se încălzește din cauza activității mușchilor în timpul efortului.,nu,nu,nu,,10.0
-1,B1_03,B1_C2,indeplinit,ridicata,Elevul explică clar că evaporarea transpirației duce la pierderea de căldură și ajută la reglarea temperaturii corpului.,nu,nu,nu,,10.0
-1,B1_04,B1_C1,indeplinit,ridicata,„Când alergăm ne încingem” exprimă clar faptul că temperatura corpului crește în timpul efortului.,nu,nu,nu,,10.0
-1,B1_04,B1_C2,indeplinit,ridicata,"„Apa care iese pe piele se usucă și ia cu ea din căldură, așa ne răcorim” explică evaporarea transpirației și faptul că aceasta preia căldură pentru a răci corpul.",nu,nu,nu,,10.0
-1,B1_07,B1_C1,neindeplinit,ridicata,Nu spune că la efort corpul produce căldură sau că temperatura crește; „grăsimea arsă” nu exprimă această idee.,nu,nu,nu,,0.0
-1,B1_07,B1_C2,neindeplinit,ridicata,"Menționează evaporarea, dar afirmă greșit că aceasta încălzește corpul, ceea ce contrazice criteriul.",nu,nu,nu,,0.0
-1,B2_03,B2_C1,indeplinit,ridicata,"Răspunsul menționează că prin fotosinteză plantele își produc substanțele hrănitoare, ceea ce acoperă criteriul.",nu,nu,nu,,10.0
-1,B2_03,B2_C2,indeplinit,ridicata,Răspunsul menționează explicit că lumina le dă energia necesară fotosintezei.,nu,nu,nu,,10.0
-1,B2_05,B2_C1,indeplinit,ridicata,"Elevul menționează că planta își „gateste zaharul”, ceea ce exprimă clar ideea că își produce singură hrana sub formă de zaharuri.",nu,nu,nu,,10.0
-1,B2_05,B2_C2,indeplinit,ridicata,Analogia cu „o bucătărie care merge pe soare” indică faptul că lumina reprezintă sursa de energie pentru proces.,nu,nu,nu,,10.0
-1,B2_09,B2_C1,partial,ridicata,"Numește procesul de fotosinteză, dar nu menționează explicit că planta își produce hrana. Este un termen corect dar fără explicație completă.",nu,nu,nu,,3.0
-1,B2_09,B2_C2,neindeplinit,ridicata,Nu menționează că lumina servește drept sursă de energie pentru fotosinteză.,nu,nu,nu,,3.0
-1,G1_03,G1_C1,indeplinit,ridicata,"Elevul menționează explicit că Pământul se învârte în jurul Soarelui cu axa înclinată, acoperind pe deplin cerința.",nu,nu,nu,,10.0
-1,G1_03,G1_C2,indeplinit,ridicata,"Elevul explică cum orientarea emisferei spre Soare face ca razele să cadă mai drept pentru a crea vara, respectiv invers pentru iarnă.",nu,nu,nu,,10.0
-1,G1_05,G1_C1,indeplinit,ridicata,"Elevul menționează explicit că „pamantul e aplecat intr-o parte”, ceea ce corespunde înclinării axei Pământului.",nu,nu,nu,,10.0
-1,G1_05,G1_C2,indeplinit,ridicata,"Explică faptul că pe parcursul mișcării în jurul Soarelui o dată o emisferă este cu fața spre soare și altă dată cealaltă, acoperind ideea că razele sunt primite mai direct alternativ.",nu,nu,nu,,10.0
-1,G1_09,G1_C1,indeplinit,ridicata,Elevul menționează direct înclinarea axei Pământului.,nu,nu,nu,,5.0
-1,G1_09,G1_C2,neindeplinit,ridicata,"Elevul menționează cauza primară, dar omite explicarea modului în care unghiul razelor sau lungimea zilelor se schimbă în timpul mișcării în jurul Soarelui.",nu,nu,nu,,5.0
-1,G2_01,G2_C1,indeplinit,ridicata,"Elevul menționează explicit că „Aerul se încălzește de la sol”, îndeplinind complet criteriul.",nu,nu,nu,,10.0
-1,G2_01,G2_C2,indeplinit,ridicata,"Elevul menționează că „sus aerul e mai rarefiat și se răcește”, explicând corect ideea de la nivel de gimnaziu.",nu,nu,nu,,10.0
-1,G2_04,G2_C1,indeplinit,ridicata,"Elevul menționează că „căldura vine mai ales de la pământul încălzit de soare”, exprimând clar ideea că aerul se încălzește de la suprafața pământului.",nu,nu,nu,,10.0
-1,G2_04,G2_C2,indeplinit,ridicata,"Elevul explică faptul că sus aerul este „subțire” (aer rarefiat) și „nu ține căldura”, atingând complet cerința de la gimnaziu.",nu,nu,nu,,10.0
-1,G2_11,G2_C1,neindeplinit,ridicata,Elevul nu menționează că aerul se încălzește de la suprafața pământului.,nu,nu,nu,,0.0
-1,G2_11,G2_C2,neindeplinit,ridicata,Răspunsul nu face referire la rarefierea aerului sau la presiunea atmosferică la altitudine.,nu,nu,nu,,0.0
+1,F1_01,F1_C1,indeplinit,ridicata,"Elevul menționează direct că „vara temperatura crește”, ceea ce îndeplinește complet prima cerință.",nu,nu,nu,,10.0
+1,F1_01,F1_C2,indeplinit,ridicata,"Elevul explică clar că particulele vibrează mai puternic și se îndepărtează, făcând materialul să ocupe mai mult loc.",nu,nu,nu,,10.0
+1,F1_05,F1_C1,indeplinit,ridicata,"„Soarele le încinge” exprimă clar că șina primește căldură și se încălzește, chiar și fără a folosi termenul tehnic de temperatură.",nu,nu,nu,,10.0
+1,F1_05,F1_C2,indeplinit,ridicata,"Elevul explică în limbaj propriu că interiorul metalului se mișcă mai mult și se împinge, ceea ce corespunde vibrației intense a particulelor și ocupării unui spațiu mai mare.",nu,nu,nu,,10.0
+1,F1_11,F1_C1,neindeplinit,ridicata,"Elevul nu menționează nicăieri că temperatura crește sau că șina se încălzește, ci doar discută efectul practic (spațiile lăsate între șine).",da,nu,da,(c) răspuns atipic,0.0
+1,F1_11,F1_C2,neindeplinit,ridicata,"Răspunsul nu conține nicio explicație referitoare la particule, atomi sau modul în care acestea se mișcă și se depărtează.",da,nu,da,(c) răspuns atipic,0.0
+1,F2_03,F2_C1,indeplinit,ridicata,"Elevul menționează că vaporul conține mult aer față de fier, ceea ce face ca densitatea medie să fie mai mică decât a apei.",nu,nu,nu,,7.5
+1,F2_03,F2_C2,partial,ridicata,"Elevul spune că „apa îl împinge în sus”, dar nu menționează nicăieri că vaporul dezlocuiește o cantitate mare de apă pentru a produce această forță.",nu,nu,nu,,7.5
+1,F2_04,F2_C1,indeplinit,ridicata,"Elevul menționează că vaporul este gol și că „socotit tot, e mai ușor decât aceeași cantitate de apă”, explicând ideea că densitatea medie a vaporului (cu tot cu aerul din interior) este mai mică decât a apei.",nu,nu,nu,,7.5
+1,F2_04,F2_C2,partial,ridicata,"Elevul spune că „apa îl împinge în sus”, dar nu menționează nicăieri că vaporul dezlocuiește sau dă la o parte o cantitate mare de apă. Mecanismul forței arhimedice este parțial atins prin împingerea în sus, dar lipsește aspectul legat de volumul de apă dezlocuit.",nu,nu,nu,,7.5
+1,B1_03,B1_C1,indeplinit,ridicata,"Elevul menționează că corpul se încălzește din cauza muncii mușchilor, acoperind perfect ideea că în timpul efortului corpul produce mai multă căldură.",nu,nu,nu,,10.0
+1,B1_03,B1_C2,indeplinit,ridicata,"Elevul explică clar că evaporarea transpirației pierde căldură și ajută la menținerea temperaturii corpului, ceea ce corespunde răcirii organismului.",nu,nu,nu,,10.0
+1,B1_04,B1_C1,indeplinit,ridicata,"„Când alergăm ne încingem” exprimă clar faptul că temperatura corpului crește în timpul efortului, folosind limbajul specific de gimnaziu.",nu,nu,nu,,10.0
+1,B1_04,B1_C2,indeplinit,ridicata,"„Apa care iese pe piele se usucă și ia cu ea din căldură, așa ne răcorim” explică corect evaporarea transpirației și rolul ei de a prelua căldura pentru a răci corpul.",nu,nu,nu,,10.0
+1,B1_07,B1_C1,neindeplinit,ridicata,Nu menționează că în timpul efortului corpul produce mai multă căldură sau că temperatura crește; ideea lipsește.,nu,nu,nu,,0.0
+1,B1_07,B1_C2,neindeplinit,ridicata,"Menționează evaporarea transpirației, dar afirmă că aceasta încălzește corpul, ceea ce contrazice efectul de răcire cerut de criteriu.",nu,nu,nu,,0.0
+1,B2_03,B2_C1,indeplinit,ridicata,"Elevul menționează clar că plantele își produc substanțele hrănitoare prin procesul de fotosinteză, îndeplinind cerința criteriului.",nu,nu,nu,,10.0
+1,B2_03,B2_C2,indeplinit,ridicata,"Elevul precizează direct că lumina le dă energia necesară acestui proces, acoperind complet ideea de sursă de energie.",nu,nu,nu,,10.0
+1,B2_06,B2_C1,indeplinit,ridicata,"Elevul menționează că planta produce zahăr cu care se hrănește și crește, ceea ce exprimă clar ideea de producere a propriei hrane (substanțe organice).",nu,nu,nu,,10.0
+1,B2_06,B2_C2,indeplinit,ridicata,"Elevul menționează că razele sunt absorbite și energia lor este transformată în zahăr, indicând implicit sau explicit rolul de sursă de energie a luminii.",nu,nu,nu,,10.0
+1,B2_09,B2_C1,partial,medie,"Numește fotosinteza, dar nu menționează explicit că prin acest proces planta își produce hrana (zaharuri sau substanțe organice).",nu,nu,nu,,3.0
+1,B2_09,B2_C2,neindeplinit,ridicata,Nu menționează deloc că lumina reprezintă sursa de energie pentru procesul de fotosinteză.,nu,nu,nu,,3.0
+1,G1_02,G1_C1,indeplinit,ridicata,"Elevul menționează în mod explicit că axa de rotație este înclinată, ideea de la acest criteriu fiind exprimată corect și complet.",nu,nu,nu,,10.0
+1,G1_02,G1_C2,indeplinit,ridicata,Elevul explică mișcarea de revoluție și faptul că emisferele primesc pe rând mai multă lumină și căldură pe parcursul anului.,nu,nu,nu,,10.0
+1,G1_04,G1_C1,indeplinit,ridicata,„Pământul stă puțin strâmb” exprimă clar și corect în limbaj de zi cu zi ideea că axa Pământului este înclinată.,nu,nu,nu,,10.0
+1,G1_04,G1_C2,indeplinit,ridicata,"Explică faptul că pe parcursul anului lumina vine mai drept și ziua e mai lungă pentru o emisferă, iar apoi invers pentru cealaltă.",nu,nu,nu,,10.0
+1,G1_09,G1_C1,indeplinit,ridicata,"Elevul menționează direct „înclinarea axei Pământului”, exprimând clar și corect ideea criteriului.",nu,nu,nu,,5.0
+1,G1_09,G1_C2,neindeplinit,ridicata,"Elevul menționează înclinarea axei, dar nu explică deloc modul în care radiația solară cade diferit pe emisfere în timpul mișcării în jurul Soarelui.",nu,nu,nu,,5.0
+1,G2_01,G2_C1,indeplinit,ridicata,"Elevul menționează explicit că „aerul se încălzește de la sol”, acoperind integral cerința criteriului.",nu,nu,nu,,10.0
+1,G2_01,G2_C2,indeplinit,ridicata,"Elevul explică faptul că sus aerul este mai rarefiat și că se răcește odată cu altitudinea, atingând corect ideea criteriului.",nu,nu,nu,,10.0
+1,G2_05,G2_C1,indeplinit,ridicata,„pamantul care incalzeste aerul e mai jos” explică corect că aerul este încălzit de la suprafața pământului.,nu,nu,nu,,10.0
+1,G2_05,G2_C2,indeplinit,ridicata,„aerul de sus e mai putin si mai rar asa ca nu poate sa tina cald” exprimă ideea că aerul este rarefiat la altitudine și reține mai puțină căldură.,nu,nu,nu,,10.0
+1,G2_11,G2_C1,neindeplinit,ridicata,"Elevul nu menționează că aerul se încălzește de la suprafața pământului, ci dă vina pe prezența zăpezii.",nu,nu,nu,,0.0
+1,G2_11,G2_C2,neindeplinit,ridicata,Elevul nu explică faptul că aerul este rarefiat la altitudine și că reține mai puțină căldură.,nu,nu,nu,,0.0
+1,F2_13,F2_C1,neindeplinit,ridicata,"Elevul afirmă că „vaporul cu densitatea mai mare decât apa plutesc”, ceea ce contrazice principiul plutirii și nu menționează prezența aerului sau densitatea medie.",nu,nu,nu,,2.5
+1,F2_13,F2_C2,partial,ridicata,"Menționează că „forta ii ridica la suprafata”, dar nu explică faptul că această forță apare pentru că vaporul dislocă un volum mare de apă.",nu,nu,nu,,2.5

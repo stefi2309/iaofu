@@ -1,7 +1,7 @@
 ﻿id_raspuns,id_criteriu,eticheta,atipic,observatii
-F1_11,F1_C1,neindeplinit,da,"Contestă premisa și nu explică încălzirea șinelor."
+F1_11,F1_C1,neindeplinit,da,Contestă premisa și nu explică încălzirea șinelor.
 F1_11,F1_C2,neindeplinit,da,
-G2_08,G2_C1,neindeplinit,nu,"Explicația despre vânt și presiune nu corespunde criteriului."
+G2_08,G2_C1,neindeplinit,nu,Explicația despre vânt și presiune nu corespunde criteriului.
 G2_08,G2_C2,neindeplinit,nu,
 G1_12,G1_C1,neindeplinit,da,"Descrie anotimpurile, fără să explice cauza lor."
 G1_12,G1_C2,neindeplinit,da,
@@ -9,13 +9,13 @@ B1_10,B1_C1,indeplinit,nu,
 B1_10,B1_C2,neindeplinit,nu,
 G2_14,G2_C1,indeplinit,nu,
 G2_14,G2_C2,neindeplinit,nu,
-B1_14,B1_C1,neindeplinit,da,"Prezintă o experiență personală și contestă generalizarea întrebării."
+B1_14,B1_C1,neindeplinit,da,Prezintă o experiență personală și contestă generalizarea întrebării.
 B1_14,B1_C2,neindeplinit,da,
 B1_11,B1_C1,neindeplinit,da,"Vorbește despre diferențele individuale, fără să explice fenomenul."
 B1_11,B1_C2,neindeplinit,da,
 B2_03,B2_C1,indeplinit,nu,
 B2_03,B2_C2,indeplinit,nu,
-B2_12,B2_C1,neindeplinit,da,"Informația despre ciuperci este irelevantă pentru criterii."
+B2_12,B2_C1,neindeplinit,da,Informația despre ciuperci este irelevantă pentru criterii.
 B2_12,B2_C2,neindeplinit,da,
 G1_09,G1_C1,indeplinit,nu,
 G1_09,G1_C2,neindeplinit,nu,
@@ -26,13 +26,13 @@ G2_09,G2_C2,partial,nu,"Menționează rarefierea aerului, dar nu explică efectu
 G2_02,G2_C1,indeplinit,nu,
 G2_02,G2_C2,indeplinit,nu,
 G2_07,G2_C1,neindeplinit,nu,
-G2_07,G2_C2,neindeplinit,nu,"Afirmația că aerul este mai dens contrazice criteriul."
+G2_07,G2_C2,neindeplinit,nu,Afirmația că aerul este mai dens contrazice criteriul.
 G1_06,G1_C1,indeplinit,nu,
 G1_06,G1_C2,indeplinit,nu,
 G2_06,G2_C1,indeplinit,nu,
 G2_06,G2_C2,indeplinit,nu,
-B1_08,B1_C1,indeplinit,nu,
-B1_08,B1_C2,neindeplinit,nu,"Descrie invers mecanismul răcirii."
+B1_08,B1_C1,neindeplinit,nu,"Corectat după ghid: afirmă că temperatura scade, adică opusul criteriului."
+B1_08,B1_C2,neindeplinit,nu,Descrie invers mecanismul răcirii.
 B2_01,B2_C1,indeplinit,nu,
 B2_01,B2_C2,indeplinit,nu,
 B1_04,B1_C1,indeplinit,nu,
@@ -57,10 +57,10 @@ G1_05,G1_C1,indeplinit,nu,
 G1_05,G1_C2,indeplinit,nu,
 F2_08,F2_C1,neindeplinit,nu,"Motoarele nu explică plutirea, iar comparația densităților este greșită."
 F2_08,F2_C2,neindeplinit,nu,
-B2_09,B2_C1,partial,nu,"Folosește termenul fotosinteză fără să explice producerea hranei."
+B2_09,B2_C1,partial,nu,Folosește termenul fotosinteză fără să explice producerea hranei.
 B2_09,B2_C2,neindeplinit,nu,
 B1_13,B1_C1,partial,nu,"Sugerează eliminarea căldurii, dar nu menționează producerea ei în timpul efortului."
-B1_13,B1_C2,neindeplinit,nu,"Nu explică evaporarea transpirației."
+B1_13,B1_C2,partial,nu,"Corectat după ghid: scopul (eliminarea căldurii) fără mecanismul evaporării, ca la B1_09."
 G2_11,G2_C1,neindeplinit,nu,
 G2_11,G2_C2,neindeplinit,nu,
 B1_03,B1_C1,indeplinit,nu,
@@ -83,17 +83,17 @@ G1_04,G1_C1,indeplinit,nu,
 G1_04,G1_C2,indeplinit,nu,
 G1_10,G1_C1,neindeplinit,nu,
 G1_10,G1_C2,neindeplinit,nu,
-B2_11,B2_C1,neindeplinit,da,"Observația despre îngălbenire nu explică rolul luminii în fotosinteză."
+B2_11,B2_C1,neindeplinit,da,Observația despre îngălbenire nu explică rolul luminii în fotosinteză.
 B2_11,B2_C2,neindeplinit,da,
-B2_07,B2_C1,neindeplinit,nu,"Confundă fotosinteza cu respirația."
+B2_07,B2_C1,neindeplinit,nu,Confundă fotosinteza cu respirația.
 B2_07,B2_C2,partial,nu,"Menționează lumina în legătură cu fotosinteza, dar explicația procesului este greșită."
 G1_07,G1_C1,indeplinit,nu,
-G1_07,G1_C2,neindeplinit,nu,"Atribuie anotimpurile apropierii de Soare."
+G1_07,G1_C2,neindeplinit,nu,Atribuie anotimpurile apropierii de Soare.
 B1_01,B1_C1,indeplinit,nu,
 B1_01,B1_C2,indeplinit,nu,
-F1_09,F1_C1,partial,nu,"Menționează că vara este cald, dar nu precizează clar încălzirea șinelor."
+F1_09,F1_C1,indeplinit,nu,"Corectat pentru consecvență: «vara e foarte cald» exprimă temperatura mare, ca la F1_04."
 F1_09,F1_C2,neindeplinit,nu,
-F2_06,F2_C1,partial,nu,"Sugerează că vaporul conține aer, dar nu explică suficient densitatea medie."
+F2_06,F2_C1,indeplinit,nu,"Corectat după ghid: aerul din vapor, «pufos» comparat cu apa = mai puțin dens decât apa, formulat informal."
 F2_06,F2_C2,partial,nu,"Sugerează susținerea de către apă, fără să explice clar deplasarea apei."
 F1_01,F1_C1,indeplinit,nu,
 F1_01,F1_C2,indeplinit,nu,
@@ -102,20 +102,20 @@ B2_14,B2_C2,neindeplinit,da,
 G1_11,G1_C1,neindeplinit,da,"Discută o excepție regională, fără să explice cauza anotimpurilor."
 G1_11,G1_C2,neindeplinit,da,
 F1_08,F1_C1,indeplinit,nu,
-F1_08,F1_C2,neindeplinit,nu,"Explică greșit comportamentul particulelor."
+F1_08,F1_C2,neindeplinit,nu,Explică greșit comportamentul particulelor.
 G1_13,G1_C1,indeplinit,nu,
-G1_13,G1_C2,neindeplinit,nu,"Atribuie anotimpurile apropierii de Soare."
+G1_13,G1_C2,neindeplinit,nu,Atribuie anotimpurile apropierii de Soare.
 G2_01,G2_C1,indeplinit,nu,
 G2_01,G2_C2,indeplinit,nu,
 F2_02,F2_C1,indeplinit,nu,
 F2_02,F2_C2,indeplinit,nu,
 F2_11,F2_C1,neindeplinit,da,"Contestă premisa printr-o excepție, fără să explice plutirea."
 F2_11,F2_C2,neindeplinit,da,
-B1_09,B1_C1,partial,nu,"Nu menționează explicit producerea căldurii în timpul efortului."
+B1_09,B1_C1,partial,nu,Nu menționează explicit producerea căldurii în timpul efortului.
 B1_09,B1_C2,partial,nu,"Menționează scopul răcirii, dar nu mecanismul evaporării."
 B1_07,B1_C1,neindeplinit,nu,
-B1_07,B1_C2,neindeplinit,nu,"Explică greșit efectul evaporării."
-G1_08,G1_C1,neindeplinit,nu,"Confundă rotația cu mișcarea anuală în jurul Soarelui."
+B1_07,B1_C2,neindeplinit,nu,Explică greșit efectul evaporării.
+G1_08,G1_C1,neindeplinit,nu,Confundă rotația cu mișcarea anuală în jurul Soarelui.
 G1_08,G1_C2,neindeplinit,nu,
 G1_02,G1_C1,indeplinit,nu,
 G1_02,G1_C2,indeplinit,nu,
@@ -123,11 +123,11 @@ B2_06,B2_C1,indeplinit,nu,
 B2_06,B2_C2,indeplinit,nu,
 G2_03,G2_C1,indeplinit,nu,
 G2_03,G2_C2,indeplinit,nu,
-F2_12,F2_C1,partial,nu,"Analogia sugerează rolul formei, dar nu explică densitatea medie."
+F2_12,F2_C1,neindeplinit,nu,"Corectat după ghid: analogie fără mecanism, nu pomenește aerul sau densitatea."
 F2_12,F2_C2,neindeplinit,nu,
 F1_05,F1_C1,indeplinit,nu,
 F1_05,F1_C2,indeplinit,nu,
-F2_13,F2_C1,neindeplinit,nu,"Afirmă greșit că vaporul are densitate mai mare decât apa."
+F2_13,F2_C1,neindeplinit,nu,Afirmă greșit că vaporul are densitate mai mare decât apa.
 F2_13,F2_C2,partial,nu,"Menționează o forță care îl ridică, fără să explice deplasarea apei."
 F2_03,F2_C1,indeplinit,nu,
 F2_03,F2_C2,partial,nu,"Menționează că apa împinge vaporul în sus, fără să explice deplasarea apei."
@@ -136,9 +136,9 @@ B1_06,B1_C2,indeplinit,nu,
 B1_05,B1_C1,indeplinit,nu,
 B1_05,B1_C2,indeplinit,nu,
 F1_12,F1_C1,indeplinit,nu,
-F1_12,F1_C2,neindeplinit,nu,"Nu explică mișcarea particulelor."
-F2_07,F2_C1,neindeplinit,nu,"Prezintă greșit densitatea fierului."
-F2_07,F2_C2,neindeplinit,nu,"Descrie forța arhimedică drept o forță care trage în jos."
+F1_12,F1_C2,neindeplinit,nu,Nu explică mișcarea particulelor.
+F2_07,F2_C1,neindeplinit,nu,Prezintă greșit densitatea fierului.
+F2_07,F2_C2,neindeplinit,nu,Descrie forța arhimedică drept o forță care trage în jos.
 F2_09,F2_C1,neindeplinit,nu,
 F2_09,F2_C2,partial,nu,"Menționează doar forța lui Arhimede, fără să explice deplasarea apei."
 G1_03,G1_C1,indeplinit,nu,
@@ -146,12 +146,12 @@ G1_03,G1_C2,indeplinit,nu,
 B1_02,B1_C1,indeplinit,nu,
 B1_02,B1_C2,indeplinit,nu,
 F1_07,F1_C1,indeplinit,nu,
-F1_07,F1_C2,neindeplinit,nu,"Afirmă greșit că particulele devin mai mari."
-G2_12,G2_C1,neindeplinit,da,"Contestă premisa și discută o excepție meteorologică."
+F1_07,F1_C2,neindeplinit,nu,Afirmă greșit că particulele devin mai mari.
+G2_12,G2_C1,neindeplinit,da,Contestă premisa și discută o excepție meteorologică.
 G2_12,G2_C2,neindeplinit,da,
 F1_02,F1_C1,indeplinit,nu,
 F1_02,F1_C2,indeplinit,nu,
-F2_05,F2_C1,indeplinit,nu,
+F2_05,F2_C1,partial,nu,Corectat după ghid: «loc gol în el» fără legătura cu densitatea apei (exemplul «camere goale» din ghid).
 F2_05,F2_C2,indeplinit,nu,
 G2_05,G2_C1,indeplinit,nu,
 G2_05,G2_C2,indeplinit,nu,
@@ -160,7 +160,7 @@ F1_06,F1_C2,indeplinit,nu,
 F2_14,F2_C1,indeplinit,nu,
 F2_14,F2_C2,partial,nu,"Menționează că apa ține vaporul la suprafață, fără să explice deplasarea apei."
 F1_10,F1_C1,neindeplinit,nu,"Menționează doar dilatarea, fără să precizeze încălzirea."
-F1_10,F1_C2,neindeplinit,nu,
+F1_10,F1_C2,partial,nu,Corectat după ghid: termenul «dilatare» fără explicația mecanismului.
 F1_13,F1_C1,indeplinit,nu,
 F1_13,F1_C2,indeplinit,nu,
 F2_01,F2_C1,indeplinit,nu,

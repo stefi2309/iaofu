@@ -1,7 +1,5 @@
 # Feedback formativ pentru răspunsuri scurte
 
-> **Adnotarea din `adnotare/` este momentan provizorie (simulare).** Vezi `adnotare/PROVIZORIU.md`.
-
 Proiect IAOFU, Tema 2. Aplicația evaluează răspunsurile scurte ale elevilor pe criteriile unei grile, cu un model de limbaj (Gemini, prin API), oferă un indiciu pentru cel mai important criteriu lipsă și propune o notă calculată în cod. Profesorul decide: acceptă sau modifică.
 
 **Domeniu:** științe ale naturii, nivel gimnaziu (fizică, biologie, geografie fizică), 6 întrebări explicative.

@@ -77,7 +77,23 @@ def main():
 
     REZULTATE.mkdir(exist_ok=True)
     pd.DataFrame(predictii).to_csv(REZULTATE / f"predictii_llm_{args.set}{sufix}.csv", index=False, encoding="utf-8-sig")
-    pd.DataFrame(indicii).to_csv(REZULTATE / f"indicii_llm_{args.set}{sufix}.csv", index=False, encoding="utf-8-sig")
+    # păstrăm evaluarea manuală deja făcută pentru indiciile care au rămas identice
+    cale_ind = REZULTATE / f"indicii_llm_{args.set}{sufix}.csv"
+    nou = pd.DataFrame(indicii)
+    pastrate = 0
+    if cale_ind.exists():
+        vechi = pd.read_csv(cale_ind, dtype=str, keep_default_na=False, encoding="utf-8-sig")
+        vechi = vechi.set_index(["id_raspuns", "indiciu"])
+        for i, rd in nou.iterrows():
+            cheie = (rd["id_raspuns"], rd["indiciu"])
+            if rd["indiciu"] and cheie in vechi.index:
+                for col in ["corect", "concret", "fara_solutie", "observatii"]:
+                    nou.at[i, col] = vechi.loc[cheie, col] if not isinstance(vechi.loc[cheie, col], pd.Series) \
+                        else vechi.loc[cheie, col].iloc[0]
+                pastrate += any(nou.loc[i, ["corect", "concret", "fara_solutie"]] != "")
+    nou.to_csv(cale_ind, index=False, encoding="utf-8-sig")
+    if pastrate:
+        print(f"[info] am păstrat evaluarea manuală pentru {pastrate} indicii neschimbate")
 
     n = len(lucru)
     cost = total["intrare"] / 1e6 * config.PRET_INTRARE_1M + total["iesire"] / 1e6 * config.PRET_IESIRE_1M

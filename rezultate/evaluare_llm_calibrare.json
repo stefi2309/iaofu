@@ -22,7 +22,7 @@
       "rata_erori_atipice": 0.0,
       "rata_erori_obisnuite": 0.0,
       "atipic_detectie": {
-        "atipice_reale": 2,
+        "atipice_reale": 1,
         "marcate_de_sistem": 1,
         "detectate_corect": 1
       },

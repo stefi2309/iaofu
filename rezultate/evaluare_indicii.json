@@ -1,7 +1,7 @@
 {
-  "n_evaluate": 32,
+  "n_evaluate": 44,
   "proportie_corect": 1.0,
   "proportie_concret": 1.0,
-  "proportie_fara_solutie": 0.6562,
-  "proportie_utile": 0.6562
+  "proportie_fara_solutie": 0.6364,
+  "proportie_utile": 0.6364
 }

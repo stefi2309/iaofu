@@ -3,105 +3,105 @@
   "set": "test",
   "rulari": {
     "1": {
-      "n_raspunsuri": 54,
-      "n_criterii": 108,
-      "acord": 0.9444,
-      "cohen_kappa": 0.9061,
-      "cohen_kappa_ponderat": 0.9436,
-      "indeplinit_precizie": 0.9245,
-      "indeplinit_recall": 1.0,
-      "indeplinit_f1": 0.9608,
+      "n_raspunsuri": 66,
+      "n_criterii": 132,
+      "acord": 0.8939,
+      "cohen_kappa": 0.8201,
+      "cohen_kappa_ponderat": 0.8927,
+      "indeplinit_precizie": 0.9344,
+      "indeplinit_recall": 0.9661,
+      "indeplinit_f1": 0.95,
       "acord_pe_categorii": {
-        "atipic": 1.0,
-        "corect_apropiat": 1.0,
-        "corect_parafraza": 0.9583,
-        "gresit_cuvinte_cheie": 0.8,
-        "incomplet": 0.95
+        "atipic": 0.9615,
+        "corect_apropiat": 0.9583,
+        "corect_parafraza": 0.9375,
+        "gresit_cuvinte_cheie": 0.875,
+        "incomplet": 0.7308
       },
-      "nota_eroare_medie_absoluta": 0.25,
+      "nota_eroare_medie_absoluta": 0.394,
       "rata_erori_atipice": 0.0,
-      "rata_erori_obisnuite": 0.0682,
+      "rata_erori_obisnuite": 0.1273,
       "atipic_detectie": {
-        "atipice_reale": 10,
-        "marcate_de_sistem": 7,
-        "detectate_corect": 7
+        "atipice_reale": 11,
+        "marcate_de_sistem": 11,
+        "detectate_corect": 11
       },
       "nesigur": {
-        "raspunsuri_marcate": 12,
-        "precizie_marcaj": 0.1667,
-        "recall_erori_prinse": 0.3333,
-        "marcate_fara_motiv": 10
+        "raspunsuri_marcate": 19,
+        "precizie_marcaj": 0.3684,
+        "recall_erori_prinse": 0.6364,
+        "marcate_fara_motiv": 12
       }
     },
     "2": {
-      "n_raspunsuri": 54,
-      "n_criterii": 108,
-      "acord": 0.9537,
-      "cohen_kappa": 0.9214,
-      "cohen_kappa_ponderat": 0.9531,
-      "indeplinit_precizie": 0.9245,
-      "indeplinit_recall": 1.0,
-      "indeplinit_f1": 0.9608,
+      "n_raspunsuri": 66,
+      "n_criterii": 132,
+      "acord": 0.8939,
+      "cohen_kappa": 0.8207,
+      "cohen_kappa_ponderat": 0.8849,
+      "indeplinit_precizie": 0.9194,
+      "indeplinit_recall": 0.9661,
+      "indeplinit_f1": 0.9421,
       "acord_pe_categorii": {
-        "atipic": 1.0,
-        "corect_apropiat": 1.0,
-        "corect_parafraza": 0.9583,
-        "gresit_cuvinte_cheie": 0.85,
-        "incomplet": 0.95
+        "atipic": 0.9231,
+        "corect_apropiat": 0.9583,
+        "corect_parafraza": 0.9375,
+        "gresit_cuvinte_cheie": 0.875,
+        "incomplet": 0.7692
       },
-      "nota_eroare_medie_absoluta": 0.204,
-      "rata_erori_atipice": 0.0,
-      "rata_erori_obisnuite": 0.0568,
+      "nota_eroare_medie_absoluta": 0.47,
+      "rata_erori_atipice": 0.0455,
+      "rata_erori_obisnuite": 0.1182,
       "atipic_detectie": {
-        "atipice_reale": 10,
-        "marcate_de_sistem": 8,
-        "detectate_corect": 8
+        "atipice_reale": 11,
+        "marcate_de_sistem": 11,
+        "detectate_corect": 11
       },
       "nesigur": {
-        "raspunsuri_marcate": 12,
-        "precizie_marcaj": 0.0833,
-        "recall_erori_prinse": 0.2,
+        "raspunsuri_marcate": 19,
+        "precizie_marcaj": 0.4211,
+        "recall_erori_prinse": 0.6667,
         "marcate_fara_motiv": 11
       }
     },
     "3": {
-      "n_raspunsuri": 54,
-      "n_criterii": 108,
-      "acord": 0.9444,
-      "cohen_kappa": 0.9053,
-      "cohen_kappa_ponderat": 0.9438,
-      "indeplinit_precizie": 0.9423,
+      "n_raspunsuri": 66,
+      "n_criterii": 132,
+      "acord": 0.9242,
+      "cohen_kappa": 0.8699,
+      "cohen_kappa_ponderat": 0.9159,
+      "indeplinit_precizie": 0.9365,
       "indeplinit_recall": 1.0,
-      "indeplinit_f1": 0.9703,
+      "indeplinit_f1": 0.9672,
       "acord_pe_categorii": {
-        "atipic": 0.95,
+        "atipic": 1.0,
         "corect_apropiat": 1.0,
-        "corect_parafraza": 1.0,
-        "gresit_cuvinte_cheie": 0.85,
-        "incomplet": 0.9
+        "corect_parafraza": 0.9688,
+        "gresit_cuvinte_cheie": 0.875,
+        "incomplet": 0.7692
       },
-      "nota_eroare_medie_absoluta": 0.259,
-      "rata_erori_atipice": 0.05,
-      "rata_erori_obisnuite": 0.0568,
+      "nota_eroare_medie_absoluta": 0.417,
+      "rata_erori_atipice": 0.0,
+      "rata_erori_obisnuite": 0.0909,
       "atipic_detectie": {
-        "atipice_reale": 10,
-        "marcate_de_sistem": 8,
-        "detectate_corect": 8
+        "atipice_reale": 11,
+        "marcate_de_sistem": 11,
+        "detectate_corect": 11
       },
       "nesigur": {
-        "raspunsuri_marcate": 12,
-        "precizie_marcaj": 0.1667,
-        "recall_erori_prinse": 0.3333,
-        "marcate_fara_motiv": 10
+        "raspunsuri_marcate": 19,
+        "precizie_marcaj": 0.2632,
+        "recall_erori_prinse": 0.5556,
+        "marcate_fara_motiv": 14
       }
     }
   },
-  "stabilitate_criterii_identice": 0.963,
+  "stabilitate_criterii_identice": 0.9318,
   "medie_rulari": {
-    "acord": 0.9475,
-    "cohen_kappa": 0.9109,
-    "cohen_kappa_ponderat": 0.9468,
-    "indeplinit_f1": 0.964,
-    "nota_eroare_medie_absoluta": 0.2377
+    "acord": 0.904,
+    "cohen_kappa": 0.8369,
+    "cohen_kappa_ponderat": 0.8978,
+    "indeplinit_f1": 0.9531,
+    "nota_eroare_medie_absoluta": 0.427
   }
 }

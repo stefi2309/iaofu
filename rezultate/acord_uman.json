@@ -2,13 +2,13 @@
   "n_raspunsuri": 20,
   "n_criterii": 40,
   "criterii": {
-    "acord_procent": 0.875,
-    "cohen_kappa": 0.7901,
-    "cohen_kappa_ponderat_liniar": 0.8736
+    "acord_procent": 0.8,
+    "cohen_kappa": 0.6866,
+    "cohen_kappa_ponderat_liniar": 0.7724
   },
   "atipic": {
-    "acord_procent": 0.95,
-    "cohen_kappa": 0.8276
+    "acord_procent": 0.85,
+    "cohen_kappa": 0.4828
   },
   "matrice_confuzie": {
     "randuri_A": [
@@ -28,14 +28,14 @@
         0
       ],
       [
-        2,
-        2,
-        2
+        0,
+        3,
+        0
       ],
       [
-        0,
-        0,
-        17
+        1,
+        6,
+        13
       ]
     ]
   }
