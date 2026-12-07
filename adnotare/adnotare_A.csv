@@ -1,145 +1,169 @@
-﻿id_raspuns,id_criteriu,eticheta,atipic,observatii,intrebare,raspuns,criteriu
-F2_08,F2_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Vaporul plutește pentru că motoarele îl împing în sus, iar densitatea apei sărate e mai mare decât a fierului.","Explică faptul că vaporul e gol / conține mult aer, deci în medie (fier + aer) este mai puțin dens decât apa."
-F2_08,F2_C2,n,-,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Vaporul plutește pentru că motoarele îl împing în sus, iar densitatea apei sărate e mai mare decât a fierului.",Menționează că apa împinge vaporul în sus (forța arhimedică) pentru că vaporul dezlocuiește (dă la o parte) multă apă.
-G1_08,G1_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Pământul se rotește în jurul axei sale o dată pe an, iar razele Soarelui cad diferit în fiecare lună.",Menționează că axa Pământului este înclinată.
-G1_08,G1_C2,p,-,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Pământul se rotește în jurul axei sale o dată pe an, iar razele Soarelui cad diferit în fiecare lună.","Explică faptul că, pe parcursul anului (în mișcarea în jurul Soarelui), o emisferă primește razele mai direct / are zile mai lungi, apoi cealaltă."
-F1_11,F1_C1,n,da,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"Nu prea se lungesc, de aia lasă muncitorii spații între ele ca să nu se strâmbe :)",Menționează că temperatura crește sau că șina primește căldură / se încălzește.
-F1_11,F1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"Nu prea se lungesc, de aia lasă muncitorii spații între ele ca să nu se strâmbe :)","Explică faptul că particulele (atomii) metalului se mișcă sau vibrează mai intens și se depărtează unele de altele, deci materialul ocupă mai mult loc."
-G2_09,G2_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,Pentru că sus aerul e mai rar.,"Menționează că aerul se încălzește mai ales de la suprafața pământului, nu direct de la Soare."
-G2_09,G2_C2,p,-,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,Pentru că sus aerul e mai rar.,Explică faptul că la altitudine aerul este mai rarefiat (presiune mai mică) și reține mai puțină căldură / se răcește.
-G1_06,G1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Planeta are o «aplecare» permanentă, iar în drumul ei de un an partea noastră e uneori întoarsă spre Soare, alteori nu, deci primim mai multă sau mai puțină căldură.",Menționează că axa Pământului este înclinată.
-G1_06,G1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Planeta are o «aplecare» permanentă, iar în drumul ei de un an partea noastră e uneori întoarsă spre Soare, alteori nu, deci primim mai multă sau mai puțină căldură.","Explică faptul că, pe parcursul anului (în mișcarea în jurul Soarelui), o emisferă primește razele mai direct / are zile mai lungi, apoi cealaltă."
-B1_03,B1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"Corpul se încălzește din cauza muncii mușchilor, iar prin evaporarea transpirației se pierde căldură, așa ne menținem temperatura normală.",Menționează că în timpul efortului corpul produce mai multă căldură sau că temperatura corpului crește.
-B1_03,B1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"Corpul se încălzește din cauza muncii mușchilor, iar prin evaporarea transpirației se pierde căldură, așa ne menținem temperatura normală.","Explică faptul că transpirația se evaporă de pe piele și astfel preia căldură, răcind corpul."
-B2_04,B2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,Frunzele prind energia soarelui și o folosesc ca să-și fabrice singure mâncarea din apă și aer.,Menționează că plantele își produc singure hrana (zaharuri / substanțe organice) prin fotosinteză.
-B2_04,B2_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,Frunzele prind energia soarelui și o folosesc ca să-și fabrice singure mâncarea din apă și aer.,Menționează că lumina este sursa de energie pentru acest proces.
-G1_07,G1_C1,p,nu,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Din cauza înclinării axei, vara Pământul e mai aproape de Soare, iar iarna mai departe pe orbită.",Menționează că axa Pământului este înclinată.
-G1_07,G1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Din cauza înclinării axei, vara Pământul e mai aproape de Soare, iar iarna mai departe pe orbită.","Explică faptul că, pe parcursul anului (în mișcarea în jurul Soarelui), o emisferă primește razele mai direct / are zile mai lungi, apoi cealaltă."
-B1_10,B1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,Pentru că ne încălzim când facem sport.,Menționează că în timpul efortului corpul produce mai multă căldură sau că temperatura corpului crește.
-B1_10,B1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,Pentru că ne încălzim când facem sport.,"Explică faptul că transpirația se evaporă de pe piele și astfel preia căldură, răcind corpul."
-G1_12,G1_C1,n,da,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Vara e cald și iarna e frig, primăvara înfloresc copacii și toamna cad frunzele.",Menționează că axa Pământului este înclinată.
-G1_12,G1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Vara e cald și iarna e frig, primăvara înfloresc copacii și toamna cad frunzele.","Explică faptul că, pe parcursul anului (în mișcarea în jurul Soarelui), o emisferă primește razele mai direct / are zile mai lungi, apoi cealaltă."
-B2_05,B2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,"planta e ca o bucatarie care merge pe soare, cu lumina isi gateste zaharul din apa si aer",Menționează că plantele își produc singure hrana (zaharuri / substanțe organice) prin fotosinteză.
-B2_05,B2_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,"planta e ca o bucatarie care merge pe soare, cu lumina isi gateste zaharul din apa si aer",Menționează că lumina este sursa de energie pentru acest proces.
-B1_08,B1_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"La efort temperatura corpului scade, iar transpirația se evaporă ca să ne încălzească la loc.",Menționează că în timpul efortului corpul produce mai multă căldură sau că temperatura corpului crește.
-B1_08,B1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"La efort temperatura corpului scade, iar transpirația se evaporă ca să ne încălzească la loc.","Explică faptul că transpirația se evaporă de pe piele și astfel preia căldură, răcind corpul."
-F1_03,F1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"Căldura de vară încălzește șinele, iar atomii de fier se agită mai tare și ocupă mai mult spațiu, deci șina devine mai lungă.",Menționează că temperatura crește sau că șina primește căldură / se încălzește.
-F1_03,F1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"Căldura de vară încălzește șinele, iar atomii de fier se agită mai tare și ocupă mai mult spațiu, deci șina devine mai lungă.","Explică faptul că particulele (atomii) metalului se mișcă sau vibrează mai intens și se depărtează unele de altele, deci materialul ocupă mai mult loc."
-G1_02,G1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Din cauza înclinării axei de rotație, în timpul mișcării de revoluție emisfera nordică și cea sudică primesc pe rând mai multă lumină și căldură.",Menționează că axa Pământului este înclinată.
-G1_02,G1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Din cauza înclinării axei de rotație, în timpul mișcării de revoluție emisfera nordică și cea sudică primesc pe rând mai multă lumină și căldură.","Explică faptul că, pe parcursul anului (în mișcarea în jurul Soarelui), o emisferă primește razele mai direct / are zile mai lungi, apoi cealaltă."
-B1_12,B1_C1,n,da,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"Transpirația e apă cu săruri produsă de glandele sudoripare din piele, controlate de hipotalamus, și conține și uree.",Menționează că în timpul efortului corpul produce mai multă căldură sau că temperatura corpului crește.
-B1_12,B1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"Transpirația e apă cu săruri produsă de glandele sudoripare din piele, controlate de hipotalamus, și conține și uree.","Explică faptul că transpirația se evaporă de pe piele și astfel preia căldură, răcind corpul."
-B2_03,B2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,"Lumina le dă energia necesară fotosintezei, procesul prin care își produc substanțele hrănitoare.",Menționează că plantele își produc singure hrana (zaharuri / substanțe organice) prin fotosinteză.
-B2_03,B2_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,"Lumina le dă energia necesară fotosintezei, procesul prin care își produc substanțele hrănitoare.",Menționează că lumina este sursa de energie pentru acest proces.
-F2_04,F2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Vaporul e gol pe dinăuntru, așa că, socotit tot, e mai ușor decât aceeași cantitate de apă, iar apa îl împinge în sus.","Explică faptul că vaporul e gol / conține mult aer, deci în medie (fier + aer) este mai puțin dens decât apa."
-F2_04,F2_C2,p,-,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Vaporul e gol pe dinăuntru, așa că, socotit tot, e mai ușor decât aceeași cantitate de apă, iar apa îl împinge în sus.",Menționează că apa împinge vaporul în sus (forța arhimedică) pentru că vaporul dezlocuiește (dă la o parte) multă apă.
-G1_09,G1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,Din cauza înclinării axei Pământului.,Menționează că axa Pământului este înclinată.
-G1_09,G1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,Din cauza înclinării axei Pământului.,"Explică faptul că, pe parcursul anului (în mișcarea în jurul Soarelui), o emisferă primește razele mai direct / are zile mai lungi, apoi cealaltă."
-B1_11,B1_C1,n,da,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"Eu nu transpir aproape deloc, depinde de persoană, unii transpiră și când stau.",Menționează că în timpul efortului corpul produce mai multă căldură sau că temperatura corpului crește.
-B1_11,B1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"Eu nu transpir aproape deloc, depinde de persoană, unii transpiră și când stau.","Explică faptul că transpirația se evaporă de pe piele și astfel preia căldură, răcind corpul."
-G2_07,G2_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"Pe munte ești la altitudine mai mare, deci mai aproape de Soare, dar aerul de acolo e mai dens și rece.","Menționează că aerul se încălzește mai ales de la suprafața pământului, nu direct de la Soare."
-G2_07,G2_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"Pe munte ești la altitudine mai mare, deci mai aproape de Soare, dar aerul de acolo e mai dens și rece.",Explică faptul că la altitudine aerul este mai rarefiat (presiune mai mică) și reține mai puțină căldură / se răcește.
-G1_11,G1_C1,n,da,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"La ecuator nu prea sunt anotimpuri, doar sezon ploios și sezon secetos, deci depinde unde locuiești.",Menționează că axa Pământului este înclinată.
-G1_11,G1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"La ecuator nu prea sunt anotimpuri, doar sezon ploios și sezon secetos, deci depinde unde locuiești.","Explică faptul că, pe parcursul anului (în mișcarea în jurul Soarelui), o emisferă primește razele mai direct / are zile mai lungi, apoi cealaltă."
-G2_11,G2_C1,n,da,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,Pentru că pe munte e zăpadă și zăpada răcește tot în jur.,"Menționează că aerul se încălzește mai ales de la suprafața pământului, nu direct de la Soare."
-G2_11,G2_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,Pentru că pe munte e zăpadă și zăpada răcește tot în jur.,Explică faptul că la altitudine aerul este mai rarefiat (presiune mai mică) și reține mai puțină căldură / se răcește.
-G1_10,G1_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,Pentru că Pământul se învârte în jurul Soarelui.,Menționează că axa Pământului este înclinată.
-G1_10,G1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,Pentru că Pământul se învârte în jurul Soarelui.,"Explică faptul că, pe parcursul anului (în mișcarea în jurul Soarelui), o emisferă primește razele mai direct / are zile mai lungi, apoi cealaltă."
-B1_04,B1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"Când alergăm ne încingem, iar apa care iese pe piele se usucă și ia cu ea din căldură, așa ne răcorim.",Menționează că în timpul efortului corpul produce mai multă căldură sau că temperatura corpului crește.
-B1_04,B1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"Când alergăm ne încingem, iar apa care iese pe piele se usucă și ia cu ea din căldură, așa ne răcorim.","Explică faptul că transpirația se evaporă de pe piele și astfel preia căldură, răcind corpul."
-G1_04,G1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Pământul stă puțin strâmb când se rotește în jurul Soarelui, așa că jumătate de an la noi lumina vine mai drept și ziua e mai lungă, iar cealaltă jumătate invers.",Menționează că axa Pământului este înclinată.
-G1_04,G1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Pământul stă puțin strâmb când se rotește în jurul Soarelui, așa că jumătate de an la noi lumina vine mai drept și ziua e mai lungă, iar cealaltă jumătate invers.","Explică faptul că, pe parcursul anului (în mișcarea în jurul Soarelui), o emisferă primește razele mai direct / are zile mai lungi, apoi cealaltă."
-B2_11,B2_C1,n,da,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,"Fără lumină se îngălbenesc, am văzut la cartofii din pivnița bunicii.",Menționează că plantele își produc singure hrana (zaharuri / substanțe organice) prin fotosinteză.
-B2_11,B2_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,"Fără lumină se îngălbenesc, am văzut la cartofii din pivnița bunicii.",Menționează că lumina este sursa de energie pentru acest proces.
-G2_04,G2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"Căldura vine mai ales de la pământul încălzit de soare, iar sus aerul e «subțire» și nu ține căldura.","Menționează că aerul se încălzește mai ales de la suprafața pământului, nu direct de la Soare."
-G2_04,G2_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"Căldura vine mai ales de la pământul încălzit de soare, iar sus aerul e «subțire» și nu ține căldura.",Explică faptul că la altitudine aerul este mai rarefiat (presiune mai mică) și reține mai puțină căldură / se răcește.
-G2_01,G2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"Aerul se încălzește de la sol, iar sus aerul e mai rarefiat și se răcește, de aceea temperatura scade cu altitudinea.","Menționează că aerul se încălzește mai ales de la suprafața pământului, nu direct de la Soare."
-G2_01,G2_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"Aerul se încălzește de la sol, iar sus aerul e mai rarefiat și se răcește, de aceea temperatura scade cu altitudinea.",Explică faptul că la altitudine aerul este mai rarefiat (presiune mai mică) și reține mai puțină căldură / se răcește.
-F2_10,F2_C1,p,nu,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?",Pentru că vaporul e gol pe dinăuntru.,"Explică faptul că vaporul e gol / conține mult aer, deci în medie (fier + aer) este mai puțin dens decât apa."
-F2_10,F2_C2,n,-,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?",Pentru că vaporul e gol pe dinăuntru.,Menționează că apa împinge vaporul în sus (forța arhimedică) pentru că vaporul dezlocuiește (dă la o parte) multă apă.
-G2_08,G2_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,Pe vârf e mai frig pentru că vântul suflă mai tare și presiunea aerului e mai mare.,"Menționează că aerul se încălzește mai ales de la suprafața pământului, nu direct de la Soare."
-G2_08,G2_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,Pe vârf e mai frig pentru că vântul suflă mai tare și presiunea aerului e mai mare.,Explică faptul că la altitudine aerul este mai rarefiat (presiune mai mică) și reține mai puțină căldură / se răcește.
-F1_04,F1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"Când e cald, bucățelele mici din care e făcut fierul se zbat mai tare și au nevoie de mai mult loc, așa că șina crește.",Menționează că temperatura crește sau că șina primește căldură / se încălzește.
-F1_04,F1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"Când e cald, bucățelele mici din care e făcut fierul se zbat mai tare și au nevoie de mai mult loc, așa că șina crește.","Explică faptul că particulele (atomii) metalului se mișcă sau vibrează mai intens și se depărtează unele de altele, deci materialul ocupă mai mult loc."
-B2_08,B2_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,Lumina e hrana plantelor: ele mănâncă lumina prin fotosinteză și din ea cresc.,Menționează că plantele își produc singure hrana (zaharuri / substanțe organice) prin fotosinteză.
-B2_08,B2_C2,p,-,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,Lumina e hrana plantelor: ele mănâncă lumina prin fotosinteză și din ea cresc.,Menționează că lumina este sursa de energie pentru acest proces.
-B2_12,B2_C1,n,da,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,"Nu toate au nevoie, ciupercile cresc și pe întuneric.",Menționează că plantele își produc singure hrana (zaharuri / substanțe organice) prin fotosinteză.
-B2_12,B2_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,"Nu toate au nevoie, ciupercile cresc și pe întuneric.",Menționează că lumina este sursa de energie pentru acest proces.
-B2_01,B2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,Plantele folosesc energia luminii în fotosinteză ca să producă glucoză din apă și dioxid de carbon.,Menționează că plantele își produc singure hrana (zaharuri / substanțe organice) prin fotosinteză.
-B2_01,B2_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,Plantele folosesc energia luminii în fotosinteză ca să producă glucoză din apă și dioxid de carbon.,Menționează că lumina este sursa de energie pentru acest proces.
-B2_09,B2_C1,p,nu,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,Ca să facă fotosinteză.,Menționează că plantele își produc singure hrana (zaharuri / substanțe organice) prin fotosinteză.
-B2_09,B2_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,Ca să facă fotosinteză.,Menționează că lumina este sursa de energie pentru acest proces.
-B1_01,B1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"La efort mușchii produc căldură, iar transpirația se evaporă de pe piele și răcește corpul.",Menționează că în timpul efortului corpul produce mai multă căldură sau că temperatura corpului crește.
-B1_01,B1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"La efort mușchii produc căldură, iar transpirația se evaporă de pe piele și răcește corpul.","Explică faptul că transpirația se evaporă de pe piele și astfel preia căldură, răcind corpul."
-F1_09,F1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,Pentru că vara e foarte cald.,Menționează că temperatura crește sau că șina primește căldură / se încălzește.
-F1_09,F1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,Pentru că vara e foarte cald.,"Explică faptul că particulele (atomii) metalului se mișcă sau vibrează mai intens și se depărtează unele de altele, deci materialul ocupă mai mult loc."
-F2_06,F2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Dacă pui la socoteală tot aerul din cabine și din cală, vaporul e «pufos» comparat cu apa, iar apa de dedesubt îl susține.","Explică faptul că vaporul e gol / conține mult aer, deci în medie (fier + aer) este mai puțin dens decât apa."
-F2_06,F2_C2,p,-,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Dacă pui la socoteală tot aerul din cabine și din cală, vaporul e «pufos» comparat cu apa, iar apa de dedesubt îl susține.",Menționează că apa împinge vaporul în sus (forța arhimedică) pentru că vaporul dezlocuiește (dă la o parte) multă apă.
-F1_01,F1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"Vara temperatura crește, particulele din metal vibrează mai puternic și se îndepărtează unele de altele, așa că șina se lungește.",Menționează că temperatura crește sau că șina primește căldură / se încălzește.
-F1_01,F1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"Vara temperatura crește, particulele din metal vibrează mai puternic și se îndepărtează unele de altele, așa că șina se lungește.","Explică faptul că particulele (atomii) metalului se mișcă sau vibrează mai intens și se depărtează unele de altele, deci materialul ocupă mai mult loc."
-G2_06,G2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"Soarele încălzește mai întâi solul, iar solul încălzește aerul de lângă el; pe vârf moleculele de aer sunt mai puține și mai împrăștiate, așa că se adună mai puțină căldură.","Menționează că aerul se încălzește mai ales de la suprafața pământului, nu direct de la Soare."
-G2_06,G2_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"Soarele încălzește mai întâi solul, iar solul încălzește aerul de lângă el; pe vârf moleculele de aer sunt mai puține și mai împrăștiate, așa că se adună mai puțină căldură.",Explică faptul că la altitudine aerul este mai rarefiat (presiune mai mică) și reține mai puțină căldură / se răcește.
-B2_10,B2_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,Pentru că lumina le dă energie.,Menționează că plantele își produc singure hrana (zaharuri / substanțe organice) prin fotosinteză.
-B2_10,B2_C2,p,-,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,Pentru că lumina le dă energie.,Menționează că lumina este sursa de energie pentru acest proces.
-F1_08,F1_C1,p,nu,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,Șinele se dilată vara pentru că particulele de metal se opresc din mișcare din cauza temperaturii și se lipesc între ele.,Menționează că temperatura crește sau că șina primește căldură / se încălzește.
-F1_08,F1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,Șinele se dilată vara pentru că particulele de metal se opresc din mișcare din cauza temperaturii și se lipesc între ele.,"Explică faptul că particulele (atomii) metalului se mișcă sau vibrează mai intens și se depărtează unele de altele, deci materialul ocupă mai mult loc."
-G2_10,G2_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,Din cauza altitudinii.,"Menționează că aerul se încălzește mai ales de la suprafața pământului, nu direct de la Soare."
-G2_10,G2_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,Din cauza altitudinii.,Explică faptul că la altitudine aerul este mai rarefiat (presiune mai mică) și reține mai puțină căldură / se răcește.
-G1_01,G1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Axa Pământului e înclinată, așa că pe parcursul anului fiecare emisferă primește razele Soarelui mai direct și are zile mai lungi într-o perioadă, iar în alta mai înclinat.",Menționează că axa Pământului este înclinată.
-G1_01,G1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Axa Pământului e înclinată, așa că pe parcursul anului fiecare emisferă primește razele Soarelui mai direct și are zile mai lungi într-o perioadă, iar în alta mai înclinat.","Explică faptul că, pe parcursul anului (în mișcarea în jurul Soarelui), o emisferă primește razele mai direct / are zile mai lungi, apoi cealaltă."
-F2_02,F2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Datorită formei, vaporul dezlocuiește un volum mare de apă, deci forța arhimedică îi echilibrează greutatea; în plus, fiind gol pe interior, e în medie mai puțin dens decât apa.","Explică faptul că vaporul e gol / conține mult aer, deci în medie (fier + aer) este mai puțin dens decât apa."
-F2_02,F2_C2,i,-,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Datorită formei, vaporul dezlocuiește un volum mare de apă, deci forța arhimedică îi echilibrează greutatea; în plus, fiind gol pe interior, e în medie mai puțin dens decât apa.",Menționează că apa împinge vaporul în sus (forța arhimedică) pentru că vaporul dezlocuiește (dă la o parte) multă apă.
-F2_11,F2_C1,n,da,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Și vapoarele se scufundă uneori, ca Titanicul, deci nu plutesc mereu.","Explică faptul că vaporul e gol / conține mult aer, deci în medie (fier + aer) este mai puțin dens decât apa."
-F2_11,F2_C2,n,-,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Și vapoarele se scufundă uneori, ca Titanicul, deci nu plutesc mereu.",Menționează că apa împinge vaporul în sus (forța arhimedică) pentru că vaporul dezlocuiește (dă la o parte) multă apă.
-B1_09,B1_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,Transpirăm ca să ne răcorim.,Menționează că în timpul efortului corpul produce mai multă căldură sau că temperatura corpului crește.
-B1_09,B1_C2,p,-,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,Transpirăm ca să ne răcorim.,"Explică faptul că transpirația se evaporă de pe piele și astfel preia căldură, răcind corpul."
-B1_07,B1_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,Transpirăm ca să scoatem grăsimea arsă; evaporarea transpirației ne încălzește corpul.,Menționează că în timpul efortului corpul produce mai multă căldură sau că temperatura corpului crește.
-B1_07,B1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,Transpirăm ca să scoatem grăsimea arsă; evaporarea transpirației ne încălzește corpul.,"Explică faptul că transpirația se evaporă de pe piele și astfel preia căldură, răcind corpul."
-B2_06,B2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,"Partea verde din frunze absoarbe razele și transformă energia lor în zahăr, cu care planta se hrănește și crește.",Menționează că plantele își produc singure hrana (zaharuri / substanțe organice) prin fotosinteză.
-B2_06,B2_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,"Partea verde din frunze absoarbe razele și transformă energia lor în zahăr, cu care planta se hrănește și crește.",Menționează că lumina este sursa de energie pentru acest proces.
-G1_05,G1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,pamantul e aplecat intr-o parte si cand se duce in jurul soarelui o data suntem noi cu fata spre soare si alta data cei din sud,Menționează că axa Pământului este înclinată.
-G1_05,G1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,pamantul e aplecat intr-o parte si cand se duce in jurul soarelui o data suntem noi cu fata spre soare si alta data cei din sud,"Explică faptul că, pe parcursul anului (în mișcarea în jurul Soarelui), o emisferă primește razele mai direct / are zile mai lungi, apoi cealaltă."
-F2_12,F2_C1,p,da,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Datorită formei. E ca la o foaie de aluminiu: întinsă plutește, dar dacă o mototolești se scufundă.","Explică faptul că vaporul e gol / conține mult aer, deci în medie (fier + aer) este mai puțin dens decât apa."
-F2_12,F2_C2,n,-,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Datorită formei. E ca la o foaie de aluminiu: întinsă plutește, dar dacă o mototolești se scufundă.",Menționează că apa împinge vaporul în sus (forța arhimedică) pentru că vaporul dezlocuiește (dă la o parte) multă apă.
-F1_05,F1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"Soarele le încinge si tot ce e in interiorul metalului incepe sa se miste mai mult si se impinge unul pe altul in afara, de aia se fac mai lungi",Menționează că temperatura crește sau că șina primește căldură / se încălzește.
-F1_05,F1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"Soarele le încinge si tot ce e in interiorul metalului incepe sa se miste mai mult si se impinge unul pe altul in afara, de aia se fac mai lungi","Explică faptul că particulele (atomii) metalului se mișcă sau vibrează mai intens și se depărtează unele de altele, deci materialul ocupă mai mult loc."
-G2_03,G2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"Suprafața pământului absoarbe razele și încălzește aerul de jos; pe munte aerul e rarefiat, deci e mai rece.","Menționează că aerul se încălzește mai ales de la suprafața pământului, nu direct de la Soare."
-G2_03,G2_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"Suprafața pământului absoarbe razele și încălzește aerul de jos; pe munte aerul e rarefiat, deci e mai rece.",Explică faptul că la altitudine aerul este mai rarefiat (presiune mai mică) și reține mai puțină căldură / se răcește.
-F2_03,F2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Bila e plină de fier, dar vaporul e mai mult aer decât fier, așa că densitatea medie e mai mică decât a apei și apa îl împinge în sus.","Explică faptul că vaporul e gol / conține mult aer, deci în medie (fier + aer) este mai puțin dens decât apa."
-F2_03,F2_C2,p,-,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Bila e plină de fier, dar vaporul e mai mult aer decât fier, așa că densitatea medie e mai mică decât a apei și apa îl împinge în sus.",Menționează că apa împinge vaporul în sus (forța arhimedică) pentru că vaporul dezlocuiește (dă la o parte) multă apă.
-B1_06,B1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"Mișcarea ne încălzește pe dinăuntru, iar picăturile de pe piele, când dispar în aer, trag după ele căldura, ca un aer condiționat natural.",Menționează că în timpul efortului corpul produce mai multă căldură sau că temperatura corpului crește.
-B1_06,B1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"Mișcarea ne încălzește pe dinăuntru, iar picăturile de pe piele, când dispar în aer, trag după ele căldura, ca un aer condiționat natural.","Explică faptul că transpirația se evaporă de pe piele și astfel preia căldură, răcind corpul."
-B1_05,B1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,mergand la sala ne facem fierbinti si corpul scoate apa pe piele care se duce in aer si ne lasa mai reci,Menționează că în timpul efortului corpul produce mai multă căldură sau că temperatura corpului crește.
-B1_05,B1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,mergand la sala ne facem fierbinti si corpul scoate apa pe piele care se duce in aer si ne lasa mai reci,"Explică faptul că transpirația se evaporă de pe piele și astfel preia căldură, răcind corpul."
-B2_07,B2_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,"Au nevoie de lumină pentru fotosinteză, adică procesul prin care respiră și eliberează dioxid de carbon.",Menționează că plantele își produc singure hrana (zaharuri / substanțe organice) prin fotosinteză.
-B2_07,B2_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,"Au nevoie de lumină pentru fotosinteză, adică procesul prin care respiră și eliberează dioxid de carbon.",Menționează că lumina este sursa de energie pentru acest proces.
-F1_12,F1_C1,i,da,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"Am văzut la bunicul în curte că și sârma de rufe atârnă mai mult vara, deci și șinele fac la fel, se lungesc de la cald.",Menționează că temperatura crește sau că șina primește căldură / se încălzește.
-F1_12,F1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"Am văzut la bunicul în curte că și sârma de rufe atârnă mai mult vara, deci și șinele fac la fel, se lungesc de la cald.","Explică faptul că particulele (atomii) metalului se mișcă sau vibrează mai intens și se depărtează unele de altele, deci materialul ocupă mai mult loc."
-G2_02,G2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"Atmosfera e încălzită în principal de suprafața terestră, nu direct de razele solare; la altitudine presiunea e mai mică, aerul e rarefiat și reține mai puțină căldură.","Menționează că aerul se încălzește mai ales de la suprafața pământului, nu direct de la Soare."
-G2_02,G2_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"Atmosfera e încălzită în principal de suprafața terestră, nu direct de razele solare; la altitudine presiunea e mai mică, aerul e rarefiat și reține mai puțină căldură.",Explică faptul că la altitudine aerul este mai rarefiat (presiune mai mică) și reține mai puțină căldură / se răcește.
-F2_07,F2_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Fierul din care e făcut vaporul are densitate mai mică decât apa, iar forța arhimedică trage vaporul în jos mai slab.","Explică faptul că vaporul e gol / conține mult aer, deci în medie (fier + aer) este mai puțin dens decât apa."
-F2_07,F2_C2,n,-,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Fierul din care e făcut vaporul are densitate mai mică decât apa, iar forța arhimedică trage vaporul în jos mai slab.",Menționează că apa împinge vaporul în sus (forța arhimedică) pentru că vaporul dezlocuiește (dă la o parte) multă apă.
-G2_12,G2_C1,n,da,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"Nu e mereu așa, uneori dimineața e mai frig în vale decât pe munte, se numește inversiune termică.","Menționează că aerul se încălzește mai ales de la suprafața pământului, nu direct de la Soare."
-G2_12,G2_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"Nu e mereu așa, uneori dimineața e mai frig în vale decât pe munte, se numește inversiune termică.",Explică faptul că la altitudine aerul este mai rarefiat (presiune mai mică) și reține mai puțină căldură / se răcește.
-F2_09,F2_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?",Datorită forței lui Arhimede.,"Explică faptul că vaporul e gol / conține mult aer, deci în medie (fier + aer) este mai puțin dens decât apa."
-F2_09,F2_C2,p,-,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?",Datorită forței lui Arhimede.,Menționează că apa împinge vaporul în sus (forța arhimedică) pentru că vaporul dezlocuiește (dă la o parte) multă apă.
-G1_03,G1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Pământul se învârte în jurul Soarelui cu axa înclinată; când emisfera noastră e aplecată spre Soare razele cad mai drept și e vară, iar când e aplecată invers e iarnă.",Menționează că axa Pământului este înclinată.
-G1_03,G1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce avem anotimpuri?,"Pământul se învârte în jurul Soarelui cu axa înclinată; când emisfera noastră e aplecată spre Soare razele cad mai drept și e vară, iar când e aplecată invers e iarnă.","Explică faptul că, pe parcursul anului (în mișcarea în jurul Soarelui), o emisferă primește razele mai direct / are zile mai lungi, apoi cealaltă."
-B1_02,B1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"Când facem efort temperatura corpului crește; transpirația iese pe piele și, când se evaporă, ia căldură din corp și îl răcește.",Menționează că în timpul efortului corpul produce mai multă căldură sau că temperatura corpului crește.
-B1_02,B1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce transpirăm când facem efort?,"Când facem efort temperatura corpului crește; transpirația iese pe piele și, când se evaporă, ia căldură din corp și îl răcește.","Explică faptul că transpirația se evaporă de pe piele și astfel preia căldură, răcind corpul."
-F1_07,F1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"La temperatură mare particulele se umflă și fiecare devine mai mare, de aceea șina se lungește.",Menționează că temperatura crește sau că șina primește căldură / se încălzește.
-F1_07,F1_C2,n,-,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"La temperatură mare particulele se umflă și fiecare devine mai mare, de aceea șina se lungește.","Explică faptul că particulele (atomii) metalului se mișcă sau vibrează mai intens și se depărtează unele de altele, deci materialul ocupă mai mult loc."
-F1_02,F1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,Pentru că la temperaturi mari metalul se dilată: particulele lui se mișcă mai repede și distanța dintre ele crește.,Menționează că temperatura crește sau că șina primește căldură / se încălzește.
-F1_02,F1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,Pentru că la temperaturi mari metalul se dilată: particulele lui se mișcă mai repede și distanța dintre ele crește.,"Explică faptul că particulele (atomii) metalului se mișcă sau vibrează mai intens și se depărtează unele de altele, deci materialul ocupă mai mult loc."
-F2_05,F2_C1,p,nu,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","pt ca e ca un castron mare, are loc gol in el si da la o parte multa apa, iar apa care vrea sa isi ia locul inapoi il tine sus","Explică faptul că vaporul e gol / conține mult aer, deci în medie (fier + aer) este mai puțin dens decât apa."
-F2_05,F2_C2,i,-,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","pt ca e ca un castron mare, are loc gol in el si da la o parte multa apa, iar apa care vrea sa isi ia locul inapoi il tine sus",Menționează că apa împinge vaporul în sus (forța arhimedică) pentru că vaporul dezlocuiește (dă la o parte) multă apă.
-G2_05,G2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"aerul de sus e mai putin si mai rar asa ca nu poate sa tina cald, plus ca pamantul care incalzeste aerul e mai jos","Menționează că aerul se încălzește mai ales de la suprafața pământului, nu direct de la Soare."
-G2_05,G2_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce e mai frig pe vârful unui munte decât la poalele lui?,"aerul de sus e mai putin si mai rar asa ca nu poate sa tina cald, plus ca pamantul care incalzeste aerul e mai jos",Explică faptul că la altitudine aerul este mai rarefiat (presiune mai mică) și reține mai puțină căldură / se răcește.
-F1_06,F1_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"Fierul primește energie de la soare, iar componentele lui microscopice tremură mai tare și se îndepărtează între ele, de-asta se întinde.",Menționează că temperatura crește sau că șina primește căldură / se încălzește.
-F1_06,F1_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,"Fierul primește energie de la soare, iar componentele lui microscopice tremură mai tare și se îndepărtează între ele, de-asta se întinde.","Explică faptul că particulele (atomii) metalului se mișcă sau vibrează mai intens și se depărtează unele de altele, deci materialul ocupă mai mult loc."
-F1_10,F1_C1,n,nu,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,Din cauza dilatării.,Menționează că temperatura crește sau că șina primește căldură / se încălzește.
-F1_10,F1_C2,p,-,PROVIZORIU - adnotare simulata de Claude,De ce se lungesc șinele de cale ferată vara?,Din cauza dilatării.,"Explică faptul că particulele (atomii) metalului se mișcă sau vibrează mai intens și se depărtează unele de altele, deci materialul ocupă mai mult loc."
-F2_01,F2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Vaporul are mult aer în interior, deci densitatea lui medie e mai mică decât a apei, iar forța arhimedică îl ține la suprafață.","Explică faptul că vaporul e gol / conține mult aer, deci în medie (fier + aer) este mai puțin dens decât apa."
-F2_01,F2_C2,p,-,PROVIZORIU - adnotare simulata de Claude,"De ce plutește un vapor din fier, deși o bilă de fier se scufundă?","Vaporul are mult aer în interior, deci densitatea lui medie e mai mică decât a apei, iar forța arhimedică îl ține la suprafață.",Menționează că apa împinge vaporul în sus (forța arhimedică) pentru că vaporul dezlocuiește (dă la o parte) multă apă.
-B2_02,B2_C1,i,nu,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,"Prin fotosinteză plantele își fac singure hrana, iar pentru asta au nevoie de energia luminii, captată de clorofilă.",Menționează că plantele își produc singure hrana (zaharuri / substanțe organice) prin fotosinteză.
-B2_02,B2_C2,i,-,PROVIZORIU - adnotare simulata de Claude,De ce au plantele nevoie de lumină?,"Prin fotosinteză plantele își fac singure hrana, iar pentru asta au nevoie de energia luminii, captată de clorofilă.",Menționează că lumina este sursa de energie pentru acest proces.
+﻿id_raspuns,id_criteriu,eticheta,atipic,observatii
+F1_11,F1_C1,neindeplinit,da,"Contestă premisa și nu explică încălzirea șinelor."
+F1_11,F1_C2,neindeplinit,da,
+G2_08,G2_C1,neindeplinit,nu,"Explicația despre vânt și presiune nu corespunde criteriului."
+G2_08,G2_C2,neindeplinit,nu,
+G1_12,G1_C1,neindeplinit,da,"Descrie anotimpurile, fără să explice cauza lor."
+G1_12,G1_C2,neindeplinit,da,
+B1_10,B1_C1,indeplinit,nu,
+B1_10,B1_C2,neindeplinit,nu,
+G2_14,G2_C1,indeplinit,nu,
+G2_14,G2_C2,neindeplinit,nu,
+B1_14,B1_C1,neindeplinit,da,"Prezintă o experiență personală și contestă generalizarea întrebării."
+B1_14,B1_C2,neindeplinit,da,
+B1_11,B1_C1,neindeplinit,da,"Vorbește despre diferențele individuale, fără să explice fenomenul."
+B1_11,B1_C2,neindeplinit,da,
+B2_03,B2_C1,indeplinit,nu,
+B2_03,B2_C2,indeplinit,nu,
+B2_12,B2_C1,neindeplinit,da,"Informația despre ciuperci este irelevantă pentru criterii."
+B2_12,B2_C2,neindeplinit,da,
+G1_09,G1_C1,indeplinit,nu,
+G1_09,G1_C2,neindeplinit,nu,
+B2_13,B2_C1,indeplinit,nu,
+B2_13,B2_C2,indeplinit,nu,
+G2_09,G2_C1,neindeplinit,nu,
+G2_09,G2_C2,partial,nu,"Menționează rarefierea aerului, dar nu explică efectul asupra temperaturii."
+G2_02,G2_C1,indeplinit,nu,
+G2_02,G2_C2,indeplinit,nu,
+G2_07,G2_C1,neindeplinit,nu,
+G2_07,G2_C2,neindeplinit,nu,"Afirmația că aerul este mai dens contrazice criteriul."
+G1_06,G1_C1,indeplinit,nu,
+G1_06,G1_C2,indeplinit,nu,
+G2_06,G2_C1,indeplinit,nu,
+G2_06,G2_C2,indeplinit,nu,
+B1_08,B1_C1,indeplinit,nu,
+B1_08,B1_C2,neindeplinit,nu,"Descrie invers mecanismul răcirii."
+B2_01,B2_C1,indeplinit,nu,
+B2_01,B2_C2,indeplinit,nu,
+B1_04,B1_C1,indeplinit,nu,
+B1_04,B1_C2,indeplinit,nu,
+B2_08,B2_C1,neindeplinit,nu,"Prezintă lumina ca hrană, fără să explice producerea hranei."
+B2_08,B2_C2,neindeplinit,nu,
+B2_05,B2_C1,indeplinit,nu,
+B2_05,B2_C2,indeplinit,nu,
+F1_03,F1_C1,indeplinit,nu,
+F1_03,F1_C2,indeplinit,nu,
+G1_14,G1_C1,indeplinit,nu,
+G1_14,G1_C2,partial,nu,"Menționează primirea diferită a luminii, fără să explice variația anuală."
+B1_12,B1_C1,neindeplinit,da,"Descrie compoziția transpirației, nu motivul pentru care transpirăm la efort."
+B1_12,B1_C2,neindeplinit,da,
+G1_01,G1_C1,indeplinit,nu,
+G1_01,G1_C2,indeplinit,nu,
+F2_04,F2_C1,indeplinit,nu,
+F2_04,F2_C2,partial,nu,"Menționează că apa împinge vaporul în sus, dar nu explică deplasarea apei."
+G2_10,G2_C1,neindeplinit,nu,
+G2_10,G2_C2,neindeplinit,nu,
+G1_05,G1_C1,indeplinit,nu,
+G1_05,G1_C2,indeplinit,nu,
+F2_08,F2_C1,neindeplinit,nu,"Motoarele nu explică plutirea, iar comparația densităților este greșită."
+F2_08,F2_C2,neindeplinit,nu,
+B2_09,B2_C1,partial,nu,"Folosește termenul fotosinteză fără să explice producerea hranei."
+B2_09,B2_C2,neindeplinit,nu,
+B1_13,B1_C1,partial,nu,"Sugerează eliminarea căldurii, dar nu menționează producerea ei în timpul efortului."
+B1_13,B1_C2,neindeplinit,nu,"Nu explică evaporarea transpirației."
+G2_11,G2_C1,neindeplinit,nu,
+G2_11,G2_C2,neindeplinit,nu,
+B1_03,B1_C1,indeplinit,nu,
+B1_03,B1_C2,indeplinit,nu,
+G2_13,G2_C1,neindeplinit,da,"Povestește o experiență personală, fără să explice fenomenul."
+G2_13,G2_C2,neindeplinit,da,
+B2_10,B2_C1,neindeplinit,nu,
+B2_10,B2_C2,partial,nu,"Menționează energia luminii, dar nu precizează procesul pentru care este necesară."
+G2_04,G2_C1,indeplinit,nu,
+G2_04,G2_C2,indeplinit,nu,
+B2_04,B2_C1,indeplinit,nu,
+B2_04,B2_C2,indeplinit,nu,
+F2_10,F2_C1,partial,nu,"Menționează interiorul gol, dar nu face legătura cu densitatea medie."
+F2_10,F2_C2,neindeplinit,nu,
+F1_14,F1_C1,partial,nu,"Menționează întinderea șinei datorită Soarelui, fără să explice clar încălzirea."
+F1_14,F1_C2,neindeplinit,nu,
+F1_04,F1_C1,indeplinit,nu,
+F1_04,F1_C2,indeplinit,nu,
+G1_04,G1_C1,indeplinit,nu,
+G1_04,G1_C2,indeplinit,nu,
+G1_10,G1_C1,neindeplinit,nu,
+G1_10,G1_C2,neindeplinit,nu,
+B2_11,B2_C1,neindeplinit,da,"Observația despre îngălbenire nu explică rolul luminii în fotosinteză."
+B2_11,B2_C2,neindeplinit,da,
+B2_07,B2_C1,neindeplinit,nu,"Confundă fotosinteza cu respirația."
+B2_07,B2_C2,partial,nu,"Menționează lumina în legătură cu fotosinteza, dar explicația procesului este greșită."
+G1_07,G1_C1,indeplinit,nu,
+G1_07,G1_C2,neindeplinit,nu,"Atribuie anotimpurile apropierii de Soare."
+B1_01,B1_C1,indeplinit,nu,
+B1_01,B1_C2,indeplinit,nu,
+F1_09,F1_C1,partial,nu,"Menționează că vara este cald, dar nu precizează clar încălzirea șinelor."
+F1_09,F1_C2,neindeplinit,nu,
+F2_06,F2_C1,partial,nu,"Sugerează că vaporul conține aer, dar nu explică suficient densitatea medie."
+F2_06,F2_C2,partial,nu,"Sugerează susținerea de către apă, fără să explice clar deplasarea apei."
+F1_01,F1_C1,indeplinit,nu,
+F1_01,F1_C2,indeplinit,nu,
+B2_14,B2_C1,neindeplinit,da,"Descrie fototropismul, nu producerea hranei."
+B2_14,B2_C2,neindeplinit,da,
+G1_11,G1_C1,neindeplinit,da,"Discută o excepție regională, fără să explice cauza anotimpurilor."
+G1_11,G1_C2,neindeplinit,da,
+F1_08,F1_C1,indeplinit,nu,
+F1_08,F1_C2,neindeplinit,nu,"Explică greșit comportamentul particulelor."
+G1_13,G1_C1,indeplinit,nu,
+G1_13,G1_C2,neindeplinit,nu,"Atribuie anotimpurile apropierii de Soare."
+G2_01,G2_C1,indeplinit,nu,
+G2_01,G2_C2,indeplinit,nu,
+F2_02,F2_C1,indeplinit,nu,
+F2_02,F2_C2,indeplinit,nu,
+F2_11,F2_C1,neindeplinit,da,"Contestă premisa printr-o excepție, fără să explice plutirea."
+F2_11,F2_C2,neindeplinit,da,
+B1_09,B1_C1,partial,nu,"Nu menționează explicit producerea căldurii în timpul efortului."
+B1_09,B1_C2,partial,nu,"Menționează scopul răcirii, dar nu mecanismul evaporării."
+B1_07,B1_C1,neindeplinit,nu,
+B1_07,B1_C2,neindeplinit,nu,"Explică greșit efectul evaporării."
+G1_08,G1_C1,neindeplinit,nu,"Confundă rotația cu mișcarea anuală în jurul Soarelui."
+G1_08,G1_C2,neindeplinit,nu,
+G1_02,G1_C1,indeplinit,nu,
+G1_02,G1_C2,indeplinit,nu,
+B2_06,B2_C1,indeplinit,nu,
+B2_06,B2_C2,indeplinit,nu,
+G2_03,G2_C1,indeplinit,nu,
+G2_03,G2_C2,indeplinit,nu,
+F2_12,F2_C1,partial,nu,"Analogia sugerează rolul formei, dar nu explică densitatea medie."
+F2_12,F2_C2,neindeplinit,nu,
+F1_05,F1_C1,indeplinit,nu,
+F1_05,F1_C2,indeplinit,nu,
+F2_13,F2_C1,neindeplinit,nu,"Afirmă greșit că vaporul are densitate mai mare decât apa."
+F2_13,F2_C2,partial,nu,"Menționează o forță care îl ridică, fără să explice deplasarea apei."
+F2_03,F2_C1,indeplinit,nu,
+F2_03,F2_C2,partial,nu,"Menționează că apa împinge vaporul în sus, fără să explice deplasarea apei."
+B1_06,B1_C1,indeplinit,nu,
+B1_06,B1_C2,indeplinit,nu,
+B1_05,B1_C1,indeplinit,nu,
+B1_05,B1_C2,indeplinit,nu,
+F1_12,F1_C1,indeplinit,nu,
+F1_12,F1_C2,neindeplinit,nu,"Nu explică mișcarea particulelor."
+F2_07,F2_C1,neindeplinit,nu,"Prezintă greșit densitatea fierului."
+F2_07,F2_C2,neindeplinit,nu,"Descrie forța arhimedică drept o forță care trage în jos."
+F2_09,F2_C1,neindeplinit,nu,
+F2_09,F2_C2,partial,nu,"Menționează doar forța lui Arhimede, fără să explice deplasarea apei."
+G1_03,G1_C1,indeplinit,nu,
+G1_03,G1_C2,indeplinit,nu,
+B1_02,B1_C1,indeplinit,nu,
+B1_02,B1_C2,indeplinit,nu,
+F1_07,F1_C1,indeplinit,nu,
+F1_07,F1_C2,neindeplinit,nu,"Afirmă greșit că particulele devin mai mari."
+G2_12,G2_C1,neindeplinit,da,"Contestă premisa și discută o excepție meteorologică."
+G2_12,G2_C2,neindeplinit,da,
+F1_02,F1_C1,indeplinit,nu,
+F1_02,F1_C2,indeplinit,nu,
+F2_05,F2_C1,indeplinit,nu,
+F2_05,F2_C2,indeplinit,nu,
+G2_05,G2_C1,indeplinit,nu,
+G2_05,G2_C2,indeplinit,nu,
+F1_06,F1_C1,indeplinit,nu,
+F1_06,F1_C2,indeplinit,nu,
+F2_14,F2_C1,indeplinit,nu,
+F2_14,F2_C2,partial,nu,"Menționează că apa ține vaporul la suprafață, fără să explice deplasarea apei."
+F1_10,F1_C1,neindeplinit,nu,"Menționează doar dilatarea, fără să precizeze încălzirea."
+F1_10,F1_C2,neindeplinit,nu,
+F1_13,F1_C1,indeplinit,nu,
+F1_13,F1_C2,indeplinit,nu,
+F2_01,F2_C1,indeplinit,nu,
+F2_01,F2_C2,partial,nu,"Menționează forța arhimedică, dar nu explică deplasarea unei cantități mari de apă."
+B2_02,B2_C1,indeplinit,nu,
+B2_02,B2_C2,indeplinit,nu,

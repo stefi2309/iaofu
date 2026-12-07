@@ -2,10 +2,10 @@
   "_descriere": "Exemplele puse în promptul de evaluare (few-shot). Toate provin din setul de CALIBRARE; scriptul refuză un exemplu din setul de test. Etichetele sunt cele din adnotare; justificările sunt scrise de echipă.",
   "exemple": [
     {
-      "id_raspuns": "F1_04",
+      "id_raspuns": "F1_05",
       "criterii": [
-        {"id_criteriu": "F1_C1", "justificare": "„Când e cald” exprimă faptul că temperatura e mare.", "eticheta": "indeplinit", "incredere": "ridicata"},
-        {"id_criteriu": "F1_C2", "justificare": "„Bucățelele mici” sunt particulele; „se zbat mai tare și au nevoie de mai mult loc” spune că se mișcă mai intens și ocupă mai mult spațiu. Ideea e corectă, chiar dacă formularea nu e științifică.", "eticheta": "indeplinit", "incredere": "ridicata"}
+        {"id_criteriu": "F1_C1", "justificare": "„Soarele le încinge” spune că metalul se încălzește din cauza căldurii, deci ideea de temperatură mare e prezentă, chiar dacă nu apare cuvântul „temperatură”.", "eticheta": "indeplinit", "incredere": "ridicata"},
+        {"id_criteriu": "F1_C2", "justificare": "„Tot ce e în interiorul metalului începe să se miște mai mult și se împinge” descrie particulele care se mișcă mai intens și ocupă mai mult spațiu. Ideea e corectă, în limbaj de zi cu zi.", "eticheta": "indeplinit", "incredere": "ridicata"}
       ],
       "atipic": false
     },
