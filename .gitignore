@@ -7,8 +7,6 @@ __pycache__/
 .venv/
 venv/
 
-# Excel: fișiere temporare cât timp foaia e deschisă
-~$*.xlsx
 
 # editoare / sistem
 .vscode/
